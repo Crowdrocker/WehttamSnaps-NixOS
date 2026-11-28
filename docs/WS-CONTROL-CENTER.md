@@ -231,6 +231,36 @@ Check `systemctl status ollama`, then query `http://127.0.0.1:11434/api/tags`. V
 
 The app's system and game checks are read-only and use Linux paths/services. Confirm Steam library configuration, executable paths, OBS WebSocket settings, or GitHub CLI authentication as applicable. Arch-specific setup instructions in the app are not automatically portable to NixOS.
 
+### Dotfile Synce
+
+For application files, add it to the repo under a package directory and let GNU Stow manage it? However, source builds should generally stay outside dotfiles. For `/etc/nixos`, do not use Stow: keep it in your Git repo and copy it to `/etc/nixos` with your existing installer.
+
+A recommended layout:
+
+```text
+WehttamSnaps-NixOS/
+├── etc/nixos/        # NixOS configuration
+├── ws-control-center/
+│   └── .local/bin/ws-control-center
+└── install.sh
+```
+
+And for `/etc/nixos` sync:
+
+```bash
+sudo rsync -a --delete \
+  --exclude='hardware-configuration.nix' \
+  ./etc/nixos/ /etc/nixos/
+```
+
+The executable build can remain at:
+
+```text
+~/WS-Control-Center/src-tauri/target/release/ws-control-center
+```
+
+Use `git` for `/etc/nixos` and Stow only for user dotfiles. Avoid putting generated Rust/Node build directories in dotfiles.
+
 ## Useful links
 
 - [WS Control Center source and upstream README](https://github.com/Crowdrocker/WS-Control-Center)
