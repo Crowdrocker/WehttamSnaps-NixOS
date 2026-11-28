@@ -27,6 +27,7 @@
       };
       modules = [
         ./configuration.nix
+        ./modules/ollama.nix
         umbriel.nixosModules.default
         inir.nixosModules.default
         luciole.nixosModules.default
