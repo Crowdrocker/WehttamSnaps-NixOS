@@ -113,7 +113,14 @@ nix-shell /home/wehttamsnaps/Projects/WehttamSnaps-NixOS/etc/nixos/modules/Tauri
 npm ci
 npm run tauri build -- --no-bundle
 ```
+Or
 
+```sh
+cd /home/wehttamsnaps/WS-Control-Center
+nix-shell /etc/nixos/modules/Tauri.nix
+npm ci
+npm run tauri build -- --no-bundle
+```
 Create a launcher wrapper. The wrapper enters the Nix shell so the Tauri executable can find native NixOS libraries:
 
 ```sh
