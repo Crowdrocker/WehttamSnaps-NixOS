@@ -20,4 +20,5 @@ Review the host-specific configuration and hardware settings before applying the
 ```sh
 sudo nixos-rebuild switch --flake ./etc/nixos#Snapspc
 ```
+
 This repository is a personal configuration, not a generic installer. Do not apply it to another machine without reviewing hardware, users, services, and disk settings first.
