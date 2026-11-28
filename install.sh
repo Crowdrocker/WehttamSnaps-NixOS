@@ -1,116 +1,143 @@
 #!/usr/bin/env bash
-set -euo pipefail
+set -Eeuo pipefail
 
-REPO_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
-NIXOS_REPO="$REPO_DIR/nixos"
+REPO_DIR="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd -P)"
+NIXOS_SOURCE="$REPO_DIR/etc/nixos"
 NIXOS_DEST="/etc/nixos"
-HOST_NAME="${1:-Snapspc}"
+HOST_NAME="Snapspc"
+DRY_RUN=0
+NO_REBUILD=0
 
-echo "=================================================================="
-echo "  🪐 WehttamSnaps-NixOS Full System & Dotfiles Restore"
-echo "  Repo : $REPO_DIR"
-echo "  Host : $HOST_NAME"
-echo "=================================================================="
-echo ""
+usage() {
+  cat <<'EOF'
+Usage: ./install.sh [options]
 
-# ------------------------------------------------------------------
-# 1. Restore /etc/nixos (preserving target machine's hardware-configuration.nix)
-# ------------------------------------------------------------------
-if [[ ! -d "$NIXOS_REPO" ]]; then
-    echo "❌ Could not find $NIXOS_REPO in repository!"
-    exit 1
+Safely copy this repository's NixOS configuration to /etc/nixos, preserving
+machine-specific hardware-configuration.nix and making a timestamped backup.
+The script asks before modifying files and separately before switching systems.
+
+Options:
+  --host NAME          NixOS flake configuration to rebuild (default: Snapspc)
+  --destination PATH   Configuration destination (default: /etc/nixos)
+  --dry-run            Show the proposed file sync; do not change the system
+  --no-rebuild         Copy configuration only; do not run nixos-rebuild
+  -h, --help           Show this help
+
+Run as your regular user, not as root. The script uses sudo when needed.
+EOF
+}
+
+fail() {
+  printf 'Error: %s\n' "$*" >&2
+  exit 1
+}
+
+confirm() {
+  local prompt="$1" answer
+  [[ -t 0 ]] || fail "confirmation required but stdin is not a terminal; review the changes and run interactively"
+  read -r -p "$prompt [y/N] " answer
+  [[ "$answer" =~ ^([yY]|[yY][eE][sS])$ ]]
+}
+
+while (($#)); do
+  case "$1" in
+    --host)
+      (($# >= 2)) || fail "--host needs a value"
+      HOST_NAME="$2"
+      shift 2
+      ;;
+    --destination)
+      (($# >= 2)) || fail "--destination needs a value"
+      NIXOS_DEST="$2"
+      shift 2
+      ;;
+    --dry-run)
+      DRY_RUN=1
+      shift
+      ;;
+    --no-rebuild)
+      NO_REBUILD=1
+      shift
+      ;;
+    -h|--help)
+      usage
+      exit 0
+      ;;
+    *)
+      fail "unknown option: $1 (use --help)"
+      ;;
+  esac
+done
+
+[[ "$EUID" -ne 0 ]] || fail "run as your regular user, not with sudo; the script requests sudo for privileged steps"
+[[ -e /etc/NIXOS ]] || fail "this installer targets NixOS"
+[[ -d "$NIXOS_SOURCE" && -f "$NIXOS_SOURCE/flake.nix" && -f "$NIXOS_SOURCE/configuration.nix" ]] \
+  || fail "expected NixOS flake files under $NIXOS_SOURCE"
+grep -Fq "nixosConfigurations.$HOST_NAME" "$NIXOS_SOURCE/flake.nix" \
+  || fail "host '$HOST_NAME' is not declared in $NIXOS_SOURCE/flake.nix"
+
+for command_name in sudo rsync nixos-rebuild nix; do
+  command -v "$command_name" >/dev/null 2>&1 || fail "required command not found: $command_name"
+done
+
+printf '\nWehttamSnaps-NixOS installer\n'
+printf 'Repository config: %s\nDestination:       %s\nFlake host:        %s\n' \
+  "$NIXOS_SOURCE" "$NIXOS_DEST" "$HOST_NAME"
+printf '\nThis repository is tailored to the Snapspc host. Review its hardware,\nusers, disk mounts, enabled services, and GPU settings before applying it\nto another machine. The existing destination hardware-configuration.nix\nwill be preserved and never replaced.\n\n'
+
+if ((DRY_RUN)); then
+  printf 'Dry run: no files will be changed and no system rebuild will run.\n'
+  if [[ -d "$NIXOS_DEST" ]]; then
+    sudo rsync --archive --verbose --dry-run \
+      --exclude='/hardware-configuration.nix' --exclude='/.git' \
+      "$NIXOS_SOURCE/" "$NIXOS_DEST/"
+  else
+    printf 'Destination does not exist yet; would create it and copy the flake files.\n'
+  fi
+  exit 0
 fi
 
-echo "📦 Backing up existing $NIXOS_DEST to ${NIXOS_DEST}.bak.$(date +%Y%m%d-%H%M%S)..."
-sudo cp -a "$NIXOS_DEST" "${NIXOS_DEST}.bak.$(date +%Y%m%d-%H%M%S)"
+confirm "Proceed with installing the NixOS configuration files?" \
+  || { printf 'Cancelled; no changes made.\n'; exit 0; }
 
-echo "❄️  Syncing NixOS flake, modules, and assets to $NIXOS_DEST..."
-sudo rsync -a --delete \
-    --exclude='hardware-configuration.nix' \
-    --exclude='.git' \
-    "$NIXOS_REPO/" "$NIXOS_DEST/"
-
-# Ensure a valid hardware-configuration.nix exists on the target machine
-if [[ ! -f "$NIXOS_DEST/hardware-configuration.nix" ]]; then
-    if [[ -f "$NIXOS_REPO/hardware-configuration.nix" ]]; then
-        echo "⚠️  No hardware-configuration.nix found in $NIXOS_DEST; copying repo fallback..."
-        sudo cp "$NIXOS_REPO/hardware-configuration.nix" "$NIXOS_DEST/hardware-configuration.nix"
-    else
-        echo "🔧 Generating fresh hardware-configuration.nix..."
-        sudo nixos-generate-config --show-hardware-config | sudo tee "$NIXOS_DEST/hardware-configuration.nix" > /dev/null
-    fi
-fi
-
-# ------------------------------------------------------------------
-# 2. Rebuild NixOS Flake
-# ------------------------------------------------------------------
-echo ""
-echo "🚀 Building and switching NixOS configuration (#$HOST_NAME)..."
-sudo nixos-rebuild switch --flake "$NIXOS_DEST#$HOST_NAME" --option experimental-features "nix-command flakes"
-
-# ------------------------------------------------------------------
-# 3. Stow All Dotfiles Back to $HOME
-# ------------------------------------------------------------------
-echo ""
-echo "🔗 Stowing dotfiles from $REPO_DIR -> $HOME..."
-
-if ! command -v stow >/dev/null 2>&1; then
-    echo "❌ GNU Stow not found even after rebuild; check base.nix packages."
-    exit 1
-fi
-
-# Find all top-level package directories (excluding nixos, docs, and hidden folders)
-mapfile -t STOW_PKGS < <(
-    find "$REPO_DIR" -mindepth 1 -maxdepth 1 -type d \
-        ! -name "nixos" \
-        ! -name "docs" \
-        ! -name ".*" \
-        -printf '%f\n' | sort
-)
-
-if (( ${#STOW_PKGS[@]} > 0 )); then
-    for pkg in "${STOW_PKGS[@]}"; do
-        echo "  → Stowing $pkg..."
-        # Back up any conflicting real files/folders before stowing
-        while IFS= read -r rel_path; do
-            target="$HOME/$rel_path"
-            if [[ -e "$target" && ! -L "$target" ]]; then
-                echo "    📦 Backing up conflicting $target -> ${target}.pre-stow"
-                mv "$target" "${target}.pre-stow"
-            fi
-        done < <(cd "$REPO_DIR/$pkg" && find . -mindepth 1 \( -type f -o -type l \) | sed 's|^\./||')
-
-        stow -d "$REPO_DIR" -t "$HOME" --restow "$pkg"
-    done
+if [[ -d "$NIXOS_DEST" ]]; then
+  BACKUP_PATH="${NIXOS_DEST}.backup.$(date +%Y%m%d-%H%M%S)"
+  printf 'Creating backup: %s\n' "$BACKUP_PATH"
+  sudo cp -a -- "$NIXOS_DEST" "$BACKUP_PATH"
 else
-    echo "ℹ️  No dotfile package folders found to stow yet."
+  printf 'Creating destination: %s\n' "$NIXOS_DEST"
+  sudo mkdir -p -- "$NIXOS_DEST"
 fi
 
-# ------------------------------------------------------------------
-# 4. Post-Install Desktop & Flatpak Setup
-# ------------------------------------------------------------------
-echo ""
-echo "🛠️  Applying user desktop defaults..."
+printf 'Copying repository configuration (preserving hardware-configuration.nix)...\n'
+sudo rsync --archive --verbose \
+  --exclude='/hardware-configuration.nix' --exclude='/.git' \
+  "$NIXOS_SOURCE/" "$NIXOS_DEST/"
 
-if command -v flatpak >/dev/null 2>&1; then
-    flatpak remote-add --if-not-exists flathub https://flathub.org || true
+if [[ ! -f "$NIXOS_DEST/hardware-configuration.nix" ]]; then
+  printf 'No machine hardware configuration found; generating one for this system...\n'
+  sudo nixos-generate-config --show-hardware-config \
+    | sudo tee "$NIXOS_DEST/hardware-configuration.nix" >/dev/null
 fi
 
-if command -v xdg-mime >/dev/null 2>&1 && [[ -f /run/current-system/sw/share/applications/dev.noctalia.luciole.desktop ]]; then
-    xdg-mime default dev.noctalia.luciole.desktop inode/directory || true
+printf '\nConfiguration files are installed in %s.\n' "$NIXOS_DEST"
+if ((NO_REBUILD)); then
+  printf 'Skipped rebuild (--no-rebuild). Review the files, then apply manually:\n'
+  printf '  sudo nixos-rebuild switch --flake %q#%q --option experimental-features "nix-command flakes"\n' \
+    "$NIXOS_DEST" "$HOST_NAME"
+  exit 0
 fi
 
-if [[ -f /run/current-system/sw/share/dbus-1/services/dev.noctalia.luciole.FileManager1.service ]]; then
-    mkdir -p "$HOME/.local/share/dbus-1/services"
-    cp /run/current-system/sw/share/dbus-1/services/dev.noctalia.luciole.FileManager1.service \
-       "$HOME/.local/share/dbus-1/services/org.freedesktop.FileManager1.service"
+printf '\nThe next step evaluates, builds, and activates the selected system generation.\n'
+if confirm "Run nixos-rebuild switch for $HOST_NAME now?"; then
+  sudo nixos-rebuild switch --flake "$NIXOS_DEST#$HOST_NAME" \
+    --option experimental-features "nix-command flakes"
+  printf '\nNixOS rebuild completed. A reboot may be needed for kernel or boot changes.\n'
+else
+  printf 'Skipped rebuild. Apply later with:\n'
+  printf '  sudo nixos-rebuild switch --flake %q#%q --option experimental-features "nix-command flakes"\n' \
+    "$NIXOS_DEST" "$HOST_NAME"
 fi
 
-echo ""
-echo "=================================================================="
-echo "  ✅ Restore Complete!"
-echo "  Next steps:"
-echo "   1. Verify your user password is set: sudo passwd $USER"
-echo "   2. Reboot and choose Niri or Umbriel in SDDM"
-echo "   3. Run 'inir doctor' inside your session to verify"
-echo "=================================================================="
+printf '\nBackup (if one existed): %s\n' "${BACKUP_PATH:-not created}"
+printf 'WS Control Center source build instructions: %s/docs/WS-CONTROL-CENTER.md\n' "$REPO_DIR"
