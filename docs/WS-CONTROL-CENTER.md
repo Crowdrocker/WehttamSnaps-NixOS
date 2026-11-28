@@ -45,7 +45,7 @@ git clone https://github.com/Crowdrocker/WS-Control-Center.git
 cd WS-Control-Center
 ```
 
-You can choose another checkout location; use that path in the shell command below.
+You can choose another checkout location; use that path in the shell commands below.
 
 ## 3. Enter the Tauri development shell
 
@@ -90,6 +90,66 @@ npm run tauri build -- --no-bundle
 ```
 
 The executable is produced under `src-tauri/target/release/`.
+
+## Reopen after closing
+
+If you previously opened the app through the development server, enter the Tauri shell and run it again:
+
+```sh
+cd /home/wehttamsnaps/Projects/WS-Control-Center
+nix-shell /home/wehttamsnaps/Projects/WehttamSnaps-NixOS/etc/nixos/modules/Tauri.nix
+npm run tauri dev
+```
+
+Adjust both paths if you cloned the repositories elsewhere. This method keeps the app in development mode and reflects source changes after a restart.
+
+## Permanent application-menu entry
+
+To launch the already-built release executable from the desktop application menu, first build it:
+
+```sh
+cd /home/wehttamsnaps/Projects/WS-Control-Center
+nix-shell /home/wehttamsnaps/Projects/WehttamSnaps-NixOS/etc/nixos/modules/Tauri.nix
+npm ci
+npm run tauri build -- --no-bundle
+```
+
+Create a launcher wrapper. The wrapper enters the Nix shell so the Tauri executable can find native NixOS libraries:
+
+```sh
+mkdir -p ~/.local/bin ~/.local/share/applications
+cat > ~/.local/bin/ws-control-center <<'EOF'
+#!/usr/bin/env bash
+exec nix-shell /home/wehttamsnaps/Projects/WehttamSnaps-NixOS/etc/nixos/modules/Tauri.nix --run \
+  'exec /home/wehttamsnaps/Projects/WS-Control-Center/src-tauri/target/release/ws-control-center'
+EOF
+chmod +x ~/.local/bin/ws-control-center
+```
+
+Create the desktop entry:
+
+```sh
+cat > ~/.local/share/applications/ws-control-center.desktop <<'EOF'
+[Desktop Entry]
+Type=Application
+Name=WS Control Center
+Comment=Local workstation control center
+Exec=/home/wehttamsnaps/.local/bin/ws-control-center
+Icon=applications-system
+Terminal=false
+Categories=Utility;System;
+EOF
+```
+
+Refresh the desktop databases if your session does not show it immediately:
+
+```sh
+update-desktop-database ~/.local/share/applications 2>/dev/null || true
+```
+
+The app should then appear in Niri/Noctalia, Umbriel, or other application launchers and can be pinned in the desktop environment. Verify the executable name if Tauri changes it; the current upstream release target is `ws-control-center`.
+
+Keep the source checkout and release build present because the wrapper launches `target/release/ws-control-center` directly. To update a permanent installation, pull and rebuild the source after entering the Tauri shell.
 
 ## Ollama integration
 
@@ -140,6 +200,21 @@ Avoid deleting the lockfile or reinstalling all dependencies unless the actual e
 ### Tauri reports missing WebKitGTK, `pkg-config`, or linker libraries
 
 Confirm you entered the Nix shell and that the `Tauri.nix` file includes the Tauri Linux prerequisites. Run `pkg-config --modversion webkit2gtk-4.1` inside the shell; if it fails, verify the `webkitgtk_4_1` package is present and the shell evaluates successfully.
+
+### The permanent launcher cannot find the executable
+
+Confirm the executable exists:
+
+```sh
+ls -l /home/wehttamsnaps/Projects/WS-Control-Center/src-tauri/target/release/ws-control-center
+```
+
+If you changed the source location, update both the wrapper's `nix-shell` path and executable path. Then set the wrapper executable and refresh the desktop databases:
+
+```sh
+chmod +x ~/.local/bin/ws-control-center
+update-desktop-database ~/.local/share/applications 2>/dev/null || true
+```
 
 ### Ollama does not connect or shows no models
 
