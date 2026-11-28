@@ -1,0 +1,66 @@
+[ 75203 ms] *** PREVIEW BUTTON CLICK - RUNNING PASCUBE ***
+[ 75716 ms] BenchmarkTimerTick: WasRunning=1 Started=0 StartTicks=0
+[ 75718 ms] BenchmarkTimerTick: IsProcessRunningPure = 0
+[ 75737 ms] BenchmarkTimerTick: pgrep fallback exit code = 1
+[ 75737 ms] BenchmarkTimerTick: Final IsRunning=0
+[ 76167 ms] BenchmarkTimerTick: WasRunning=1 Started=0 StartTicks=1
+[ 76169 ms] BenchmarkTimerTick: IsProcessRunningPure = 0
+[ 76185 ms] BenchmarkTimerTick: pgrep fallback exit code = 1
+[ 76185 ms] BenchmarkTimerTick: Final IsRunning=0
+[ 77119 ms] BenchmarkTimerTick: WasRunning=1 Started=0 StartTicks=2
+[ 77121 ms] BenchmarkTimerTick: IsProcessRunningPure = 0
+[ 77137 ms] BenchmarkTimerTick: pgrep fallback exit code = 1
+[ 77137 ms] BenchmarkTimerTick: Final IsRunning=0
+[ 78119 ms] BenchmarkTimerTick: WasRunning=1 Started=0 StartTicks=3
+[ 78121 ms] BenchmarkTimerTick: IsProcessRunningPure = 0
+[ 78136 ms] BenchmarkTimerTick: pgrep fallback exit code = 1
+[ 78136 ms] BenchmarkTimerTick: Final IsRunning=0
+[ 79119 ms] BenchmarkTimerTick: WasRunning=1 Started=0 StartTicks=4
+[ 79121 ms] BenchmarkTimerTick: IsProcessRunningPure = 0
+[ 79137 ms] BenchmarkTimerTick: pgrep fallback exit code = 1
+[ 79137 ms] BenchmarkTimerTick: Final IsRunning=0
+[ 80120 ms] BenchmarkTimerTick: WasRunning=1 Started=0 StartTicks=5
+[ 80122 ms] BenchmarkTimerTick: IsProcessRunningPure = 0
+[ 80136 ms] BenchmarkTimerTick: pgrep fallback exit code = 1
+[ 80136 ms] BenchmarkTimerTick: Final IsRunning=0
+[ 81120 ms] BenchmarkTimerTick: WasRunning=1 Started=0 StartTicks=6
+[ 81122 ms] BenchmarkTimerTick: IsProcessRunningPure = 0
+[ 81136 ms] BenchmarkTimerTick: pgrep fallback exit code = 1
+[ 81136 ms] BenchmarkTimerTick: Final IsRunning=0
+[ 82119 ms] BenchmarkTimerTick: WasRunning=1 Started=0 StartTicks=7
+[ 82121 ms] BenchmarkTimerTick: IsProcessRunningPure = 0
+[ 82135 ms] BenchmarkTimerTick: pgrep fallback exit code = 1
+[ 82135 ms] BenchmarkTimerTick: Final IsRunning=0
+[ 83119 ms] BenchmarkTimerTick: WasRunning=1 Started=0 StartTicks=8
+[ 83121 ms] BenchmarkTimerTick: IsProcessRunningPure = 0
+[ 83135 ms] BenchmarkTimerTick: pgrep fallback exit code = 1
+[ 83135 ms] BenchmarkTimerTick: Final IsRunning=0
+[ 84119 ms] BenchmarkTimerTick: WasRunning=1 Started=0 StartTicks=9
+[ 84121 ms] BenchmarkTimerTick: IsProcessRunningPure = 0
+[ 84137 ms] BenchmarkTimerTick: pgrep fallback exit code = 1
+[ 84137 ms] BenchmarkTimerTick: Final IsRunning=0
+[ 85119 ms] BenchmarkTimerTick: WasRunning=1 Started=0 StartTicks=10
+[ 85121 ms] BenchmarkTimerTick: IsProcessRunningPure = 0
+[ 85136 ms] BenchmarkTimerTick: pgrep fallback exit code = 1
+[ 85136 ms] BenchmarkTimerTick: Final IsRunning=0
+[ 86119 ms] BenchmarkTimerTick: WasRunning=1 Started=0 StartTicks=11
+[ 86121 ms] BenchmarkTimerTick: IsProcessRunningPure = 0
+[ 86136 ms] BenchmarkTimerTick: pgrep fallback exit code = 1
+[ 86136 ms] BenchmarkTimerTick: Final IsRunning=0
+[ 87119 ms] BenchmarkTimerTick: WasRunning=1 Started=0 StartTicks=12
+[ 87121 ms] BenchmarkTimerTick: IsProcessRunningPure = 0
+[ 87135 ms] BenchmarkTimerTick: pgrep fallback exit code = 1
+[ 87135 ms] BenchmarkTimerTick: Final IsRunning=0
+[ 88119 ms] BenchmarkTimerTick: WasRunning=1 Started=0 StartTicks=13
+[ 88121 ms] BenchmarkTimerTick: IsProcessRunningPure = 0
+[ 88137 ms] BenchmarkTimerTick: pgrep fallback exit code = 1
+[ 88137 ms] BenchmarkTimerTick: Final IsRunning=0
+[ 89120 ms] BenchmarkTimerTick: WasRunning=1 Started=0 StartTicks=14
+[ 89122 ms] BenchmarkTimerTick: IsProcessRunningPure = 0
+[ 89136 ms] BenchmarkTimerTick: pgrep fallback exit code = 1
+[ 89136 ms] BenchmarkTimerTick: Final IsRunning=0
+[ 90119 ms] BenchmarkTimerTick: WasRunning=1 Started=0 StartTicks=15
+[ 90121 ms] BenchmarkTimerTick: IsProcessRunningPure = 0
+[ 90136 ms] BenchmarkTimerTick: pgrep fallback exit code = 1
+[ 90136 ms] BenchmarkTimerTick: Final IsRunning=0
+[ 90136 ms] BenchmarkTimerTick: pascube failed to start within 15 seconds. Aborting.

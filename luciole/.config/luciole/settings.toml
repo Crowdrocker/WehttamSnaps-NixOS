@@ -1,0 +1,20 @@
+schema_version = 1
+
+[browser]
+accessed_column_width = 156
+chooser_show_hidden = true
+chooser_sort_by = "type"
+color_scheme = "dark"
+created_column_width = 156
+group_column_width = 128
+location_column_width = 260
+modified_column_width = 156
+name_column_width = 247
+owner_column_width = 128
+permissions_column_width = 112
+remember_folder_views = true
+show_hidden = true
+show_sidebar = true
+size_column_width = 118
+sort_by = "type"
+type_column_width = 152

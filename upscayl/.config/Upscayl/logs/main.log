@@ -1,0 +1,304 @@
+[2026-11-27 21:55:53.872] [info]  🆙 Upscayl version: 2.15.0 FOSS
+[2026-11-27 21:55:53.873] [info]  🚀 UPSCAYL EXEC PATH:  /nix/store/wmlql8b58nm9a172rr4ysk3d0nqva4ph-upscayl-2.15.0-extracted/resources/bin/upscayl-bin
+[2026-11-27 21:55:53.874] [info]  🚀 MODELS PATH:  /nix/store/wmlql8b58nm9a172rr4ysk3d0nqva4ph-upscayl-2.15.0-extracted/resources/models
+[2026-11-27 21:55:53.874] [info]  🚃 App Path:  /nix/store/wmlql8b58nm9a172rr4ysk3d0nqva4ph-upscayl-2.15.0-extracted/resources/app.asar
+[2026-11-27 21:55:54.197] [info]  💻 System Info: {"platform":"linux","release":"7.3.5","arch":"x64","model":"AMD Ryzen 5 9600X 6-Core Processor","cpuCount":12,"gpu":{"active":true,"cudaComputeCapabilityMajor":0,"deviceId":5056,"gpuPreference":0,"vendorId":4098}}
+[2026-11-27 21:56:41.909] [info]  📁 Updating Folder Path:  /home/wehttamsnaps/Pictures/Wallpapers
+[2026-11-27 21:56:41.910] [info]  📁 Selected Folder Path:  /home/wehttamsnaps/Pictures/Wallpapers
+[2026-11-27 21:56:41.911] [info]  🎒 BACKEND REPORTED:  📁 Updating Folder Path:  /home/wehttamsnaps/Pictures/Wallpapers
+[2026-11-27 21:56:41.911] [info]  🗂 Setting Output Path:  /home/wehttamsnaps/Pictures/Wallpapers
+[2026-11-27 21:56:41.913] [info]  🎒 BACKEND REPORTED:  📁 Selected Folder Path:  /home/wehttamsnaps/Pictures/Wallpapers
+[2026-11-27 21:56:52.164] [info]  🔄 Resetting image paths
+[2026-11-27 21:56:59.041] [info]  🖼️ Updating Image Path:  /home/wehttamsnaps/Pictures/Wallpapers/2d33b130-e2cd-48ad-b91b-0186991a72c6.jpg
+[2026-11-27 21:56:59.041] [info]  📄 Selected File Path:  /home/wehttamsnaps/Pictures/Wallpapers/2d33b130-e2cd-48ad-b91b-0186991a72c6.jpg
+[2026-11-27 21:56:59.042] [info]  🎒 BACKEND REPORTED:  🖼️ Updating Image Path:  /home/wehttamsnaps/Pictures/Wallpapers/2d33b130-e2cd-48ad-b91b-0186991a72c6.jpg
+[2026-11-27 21:56:59.043] [info]  🖼 Selected Image Path:  /home/wehttamsnaps/Pictures/Wallpapers/2d33b130-e2cd-48ad-b91b-0186991a72c6.jpg
+[2026-11-27 21:56:59.043] [info]  📁 Selected Image Directory:  /home/wehttamsnaps/Pictures/Wallpapers
+[2026-11-27 21:56:59.043] [info]  🖼 imagePath:  /home/wehttamsnaps/Pictures/Wallpapers/2d33b130-e2cd-48ad-b91b-0186991a72c6.jpg
+[2026-11-27 21:56:59.043] [info]  🔤 Extension:  jpg
+[2026-11-27 21:56:59.044] [info]  🎒 BACKEND REPORTED:  📄 Selected File Path:  /home/wehttamsnaps/Pictures/Wallpapers/2d33b130-e2cd-48ad-b91b-0186991a72c6.jpg
+[2026-11-27 21:57:27.988] [info]  🔄 Resetting Upscaled Image Path
+[2026-11-27 21:57:27.989] [info]  ✅ Upscayl Variables:  {"model":"high-fidelity-4x","gpuId":null,"saveImageAs":"png","inputDir":"/home/wehttamsnaps/Pictures/Wallpapers","fileNameWithExt":"2d33b130-e2cd-48ad-b91b-0186991a72c6.jpg","outputDir":"/home/wehttamsnaps/Pictures/Wallpapers","outFile":"/home/wehttamsnaps/Pictures/Wallpapers/2d33b130-e2cd-48ad-b91b-0186991a72c6_upscayl_4x_high-fidelity-4x.png","fileName":"2d33b130-e2cd-48ad-b91b-0186991a72c6","scale":"4","compression":"0","customWidth":"","useCustomWidth":false,"tileSize":null}
+[2026-11-27 21:57:27.989] [info]  📢 Upscayl Command:  [
+  '-i',
+  '/home/wehttamsnaps/Pictures/Wallpapers/2d33b130-e2cd-48ad-b91b-0186991a72c6.jpg',
+  '-o',
+  '/home/wehttamsnaps/Pictures/Wallpapers/2d33b130-e2cd-48ad-b91b-0186991a72c6_upscayl_4x_high-fidelity-4x.png',
+  '-m',
+  '/nix/store/wmlql8b58nm9a172rr4ysk3d0nqva4ph-upscayl-2.15.0-extracted/resources/models',
+  '-n',
+  'high-fidelity-4x',
+  '-f',
+  'png',
+  '-c',
+  '0'
+]
+[2026-11-27 21:57:27.997] [info]  👶 Updating Child Processes:  {"binary":"/nix/store/wmlql8b58nm9a172rr4ysk3d0nqva4ph-upscayl-2.15.0-extracted/resources/bin/upscayl-bin","args":["/nix/store/wmlql8b58nm9a172rr4ysk3d0nqva4ph-upscayl-2.15.0-extracted/resources/bin/upscayl-bin","-i","/home/wehttamsnaps/Pictures/Wallpapers/2d33b130-e2cd-48ad-b91b-0186991a72c6.jpg","-o","/home/wehttamsnaps/Pictures/Wallpapers/2d33b130-e2cd-48ad-b91b-0186991a72c6_upscayl_4x_high-fidelity-4x.png","-m","/nix/store/wmlql8b58nm9a172rr4ysk3d0nqva4ph-upscayl-2.15.0-extracted/resources/models","-n","high-fidelity-4x","-f","png","-c","0"]}
+[2026-11-27 21:57:27.997] [info]  🛑 Updating Stopped:  false
+[2026-11-27 21:57:27.998] [info]  🏁 UPSCAYL
+[2026-11-27 21:57:27.998] [info]  🎒 BACKEND REPORTED:  ✅ Upscayl Variables:  {"model":"high-fidelity-4x","gpuId":null,"saveImageAs":"png","inputDir":"/home/wehttamsnaps/Pictures/Wallpapers","fileNameWithExt":"2d33b130-e2cd-48ad-b91b-0186991a72c6.jpg","outputDir":"/home/wehttamsnaps/Pictures/Wallpapers","outFile":"/home/wehttamsnaps/Pictures/Wallpapers/2d33b130-e2cd-48ad-b91b-0186991a72c6_upscayl_4x_high-fidelity-4x.png","fileName":"2d33b130-e2cd-48ad-b91b-0186991a72c6","scale":"4","compression":"0","customWidth":"","useCustomWidth":false,"tileSize":null}
+[2026-11-27 21:57:27.998] [info]  🎒 BACKEND REPORTED:  📢 Upscayl Command:  -i,/home/wehttamsnaps/Pictures/Wallpapers/2d33b130-e2cd-48ad-b91b-0186991a72c6.jpg,-o,/home/wehttamsnaps/Pictures/Wallpapers/2d33b130-e2cd-48ad-b91b-0186991a72c6_upscayl_4x_high-fidelity-4x.png,-m,/nix/store/wmlql8b58nm9a172rr4ysk3d0nqva4ph-upscayl-2.15.0-extracted/resources/models,-n,high-fidelity-4x,-f,png,-c,0
+[2026-11-27 21:57:27.998] [info]  🎒 BACKEND REPORTED:  👶 Updating Child Processes:  {"binary":"/nix/store/wmlql8b58nm9a172rr4ysk3d0nqva4ph-upscayl-2.15.0-extracted/resources/bin/upscayl-bin","args":["/nix/store/wmlql8b58nm9a172rr4ysk3d0nqva4ph-upscayl-2.15.0-extracted/resources/bin/upscayl-bin","-i","/home/wehttamsnaps/Pictures/Wallpapers/2d33b130-e2cd-48ad-b91b-0186991a72c6.jpg","-o","/home/wehttamsnaps/Pictures/Wallpapers/2d33b130-e2cd-48ad-b91b-0186991a72c6_upscayl_4x_high-fidelity-4x.png","-m","/nix/store/wmlql8b58nm9a172rr4ysk3d0nqva4ph-upscayl-2.15.0-extracted/resources/models","-n","high-fidelity-4x","-f","png","-c","0"]}
+[2026-11-27 21:57:27.998] [info]  🎒 BACKEND REPORTED:  🛑 Updating Stopped:  false
+[2026-11-27 21:57:28.003] [info]  🚀 Starting Upscayl - Copyright © 2024
+
+[2026-11-27 21:57:28.004] [info]  ✨ Detected scale x4
+✨ Using the default scale x4
+
+[2026-11-27 21:57:28.004] [info]  🎒 BACKEND REPORTED:  🚀 Starting Upscayl - Copyright © 2024
+
+[2026-11-27 21:57:28.005] [info]  🚧 UPSCAYL_PROGRESS:  🚀 Starting Upscayl - Copyright © 2024
+
+[2026-11-27 21:57:28.006] [info]  🎒 BACKEND REPORTED:  ✨ Detected scale x4
+✨ Using the default scale x4
+
+[2026-11-27 21:57:28.006] [info]  🚧 UPSCAYL_PROGRESS:  ✨ Detected scale x4
+✨ Using the default scale x4
+
+[2026-11-27 21:57:28.036] [info]  [0 AMD Radeon RX 7600 (RADV NAVI33)]  queueC=1[4]  queueG=0[1]  queueT=0[1]
+[0 AMD Radeon RX 7600 (RADV NAVI33)]  bugsbn1=0  bugbilz=0  bugcopc=0  bugihfa=0
+[0 AMD Radeon RX 7600 (RADV NAVI33)]  fp16-p/s/a=1/1/1  int8-p/s/a=1/1/1
+[0 AMD Radeon RX 7600 (RADV NAVI33)]  subgroup=64  basic=1  vote=1  ballot=1  shuffle=1
+
+[2026-11-27 21:57:28.036] [info]  🎒 BACKEND REPORTED:  [0 AMD Radeon RX 7600 (RADV NAVI33)]  queueC=1[4]  queueG=0[1]  queueT=0[1]
+[0 AMD Radeon RX 7600 (RADV NAVI33)]  bugsbn1=0  bugbilz=0  bugcopc=0  bugihfa=0
+[0 AMD Radeon RX 7600 (RADV NAVI33)]  fp16-p/s/a=1/1/1  int8-p/s/a=1/1/1
+[0 AMD Radeon RX 7600 (RADV NAVI33)]  subgroup=64  basic=1  vote=1  ballot=1  shuffle=1
+
+[2026-11-27 21:57:28.037] [info]  🚧 UPSCAYL_PROGRESS:  [0 AMD Radeon RX 7600 (RADV NAVI33)]  queueC=1[4]  queueG=0[1]  queueT=0[1]
+[0 AMD Radeon RX 7600 (RADV NAVI33)]  bugsbn1=0  bugbilz=0  bugcopc=0  bugihfa=0
+[0 AMD Radeon RX 7600 (RADV NAVI33)]  fp16-p/s/a=1/1/1  int8-p/s/a=1/1/1
+[0 AMD Radeon RX 7600 (RADV NAVI33)]  subgroup=64  basic=1  vote=1  ballot=1  shuffle=1
+
+[2026-11-27 21:57:29.138] [info]  0.00%
+
+[2026-11-27 21:57:29.139] [info]  🎒 BACKEND REPORTED:  0.00%
+
+[2026-11-27 21:57:29.140] [info]  🚧 UPSCAYL_PROGRESS:  0.00%
+
+[2026-11-27 21:57:29.401] [info]  2.78%
+
+[2026-11-27 21:57:29.402] [info]  🎒 BACKEND REPORTED:  2.78%
+
+[2026-11-27 21:57:29.402] [info]  🚧 UPSCAYL_PROGRESS:  2.78%
+
+[2026-11-27 21:57:29.661] [info]  5.56%
+
+[2026-11-27 21:57:29.661] [info]  🎒 BACKEND REPORTED:  5.56%
+
+[2026-11-27 21:57:29.662] [info]  🚧 UPSCAYL_PROGRESS:  5.56%
+
+[2026-11-27 21:57:29.921] [info]  8.33%
+
+[2026-11-27 21:57:29.922] [info]  🎒 BACKEND REPORTED:  8.33%
+
+[2026-11-27 21:57:29.924] [info]  🚧 UPSCAYL_PROGRESS:  8.33%
+
+[2026-11-27 21:57:30.184] [info]  11.11%
+
+[2026-11-27 21:57:30.185] [info]  🎒 BACKEND REPORTED:  11.11%
+
+[2026-11-27 21:57:30.186] [info]  🚧 UPSCAYL_PROGRESS:  11.11%
+
+[2026-11-27 21:57:30.237] [info]  13.89%
+
+[2026-11-27 21:57:30.237] [info]  🎒 BACKEND REPORTED:  13.89%
+
+[2026-11-27 21:57:30.238] [info]  🚧 UPSCAYL_PROGRESS:  13.89%
+
+[2026-11-27 21:57:30.505] [info]  16.67%
+
+[2026-11-27 21:57:30.505] [info]  🎒 BACKEND REPORTED:  16.67%
+
+[2026-11-27 21:57:30.506] [info]  🚧 UPSCAYL_PROGRESS:  16.67%
+
+[2026-11-27 21:57:30.767] [info]  19.44%
+
+[2026-11-27 21:57:30.768] [info]  🎒 BACKEND REPORTED:  19.44%
+
+[2026-11-27 21:57:30.768] [info]  🚧 UPSCAYL_PROGRESS:  19.44%
+
+[2026-11-27 21:57:31.029] [info]  22.22%
+
+[2026-11-27 21:57:31.030] [info]  🎒 BACKEND REPORTED:  22.22%
+
+[2026-11-27 21:57:31.030] [info]  🚧 UPSCAYL_PROGRESS:  22.22%
+
+[2026-11-27 21:57:31.290] [info]  25.00%
+
+[2026-11-27 21:57:31.291] [info]  🎒 BACKEND REPORTED:  25.00%
+
+[2026-11-27 21:57:31.291] [info]  🚧 UPSCAYL_PROGRESS:  25.00%
+
+[2026-11-27 21:57:31.551] [info]  27.78%
+
+[2026-11-27 21:57:31.551] [info]  🎒 BACKEND REPORTED:  27.78%
+
+[2026-11-27 21:57:31.552] [info]  🚧 UPSCAYL_PROGRESS:  27.78%
+
+[2026-11-27 21:57:31.603] [info]  30.56%
+
+[2026-11-27 21:57:31.603] [info]  🎒 BACKEND REPORTED:  30.56%
+
+[2026-11-27 21:57:31.604] [info]  🚧 UPSCAYL_PROGRESS:  30.56%
+
+[2026-11-27 21:57:31.866] [info]  33.33%
+
+[2026-11-27 21:57:31.867] [info]  🎒 BACKEND REPORTED:  33.33%
+
+[2026-11-27 21:57:31.868] [info]  🚧 UPSCAYL_PROGRESS:  33.33%
+
+[2026-11-27 21:57:32.128] [info]  36.11%
+
+[2026-11-27 21:57:32.129] [info]  🎒 BACKEND REPORTED:  36.11%
+
+[2026-11-27 21:57:32.129] [info]  🚧 UPSCAYL_PROGRESS:  36.11%
+
+[2026-11-27 21:57:32.390] [info]  38.89%
+
+[2026-11-27 21:57:32.391] [info]  🎒 BACKEND REPORTED:  38.89%
+
+[2026-11-27 21:57:32.392] [info]  🚧 UPSCAYL_PROGRESS:  38.89%
+
+[2026-11-27 21:57:32.652] [info]  41.67%
+
+[2026-11-27 21:57:32.653] [info]  🎒 BACKEND REPORTED:  41.67%
+
+[2026-11-27 21:57:32.654] [info]  🚧 UPSCAYL_PROGRESS:  41.67%
+
+[2026-11-27 21:57:32.914] [info]  44.44%
+
+[2026-11-27 21:57:32.914] [info]  🎒 BACKEND REPORTED:  44.44%
+
+[2026-11-27 21:57:32.915] [info]  🚧 UPSCAYL_PROGRESS:  44.44%
+
+[2026-11-27 21:57:32.966] [info]  47.22%
+
+[2026-11-27 21:57:32.967] [info]  🎒 BACKEND REPORTED:  47.22%
+
+[2026-11-27 21:57:32.968] [info]  🚧 UPSCAYL_PROGRESS:  47.22%
+
+[2026-11-27 21:57:33.230] [info]  50.00%
+
+[2026-11-27 21:57:33.231] [info]  🎒 BACKEND REPORTED:  50.00%
+
+[2026-11-27 21:57:33.231] [info]  🚧 UPSCAYL_PROGRESS:  50.00%
+
+[2026-11-27 21:57:33.491] [info]  52.78%
+
+[2026-11-27 21:57:33.492] [info]  🎒 BACKEND REPORTED:  52.78%
+
+[2026-11-27 21:57:33.492] [info]  🚧 UPSCAYL_PROGRESS:  52.78%
+
+[2026-11-27 21:57:33.752] [info]  55.56%
+
+[2026-11-27 21:57:33.753] [info]  🎒 BACKEND REPORTED:  55.56%
+
+[2026-11-27 21:57:33.754] [info]  🚧 UPSCAYL_PROGRESS:  55.56%
+
+[2026-11-27 21:57:34.014] [info]  58.33%
+
+[2026-11-27 21:57:34.015] [info]  🎒 BACKEND REPORTED:  58.33%
+
+[2026-11-27 21:57:34.016] [info]  🚧 UPSCAYL_PROGRESS:  58.33%
+
+[2026-11-27 21:57:34.277] [info]  61.11%
+
+[2026-11-27 21:57:34.278] [info]  🎒 BACKEND REPORTED:  61.11%
+
+[2026-11-27 21:57:34.279] [info]  🚧 UPSCAYL_PROGRESS:  61.11%
+
+[2026-11-27 21:57:34.330] [info]  63.89%
+
+[2026-11-27 21:57:34.330] [info]  🎒 BACKEND REPORTED:  63.89%
+
+[2026-11-27 21:57:34.331] [info]  🚧 UPSCAYL_PROGRESS:  63.89%
+
+[2026-11-27 21:57:34.594] [info]  66.67%
+
+[2026-11-27 21:57:34.595] [info]  🎒 BACKEND REPORTED:  66.67%
+
+[2026-11-27 21:57:34.595] [info]  🚧 UPSCAYL_PROGRESS:  66.67%
+
+[2026-11-27 21:57:34.855] [info]  69.44%
+
+[2026-11-27 21:57:34.855] [info]  🎒 BACKEND REPORTED:  69.44%
+
+[2026-11-27 21:57:34.856] [info]  🚧 UPSCAYL_PROGRESS:  69.44%
+
+[2026-11-27 21:57:35.116] [info]  72.22%
+
+[2026-11-27 21:57:35.117] [info]  🎒 BACKEND REPORTED:  72.22%
+
+[2026-11-27 21:57:35.118] [info]  🚧 UPSCAYL_PROGRESS:  72.22%
+
+[2026-11-27 21:57:35.377] [info]  75.00%
+
+[2026-11-27 21:57:35.377] [info]  🎒 BACKEND REPORTED:  75.00%
+
+[2026-11-27 21:57:35.378] [info]  🚧 UPSCAYL_PROGRESS:  75.00%
+
+[2026-11-27 21:57:35.640] [info]  77.78%
+
+[2026-11-27 21:57:35.640] [info]  🎒 BACKEND REPORTED:  77.78%
+
+[2026-11-27 21:57:35.641] [info]  🚧 UPSCAYL_PROGRESS:  77.78%
+
+[2026-11-27 21:57:35.692] [info]  80.56%
+
+[2026-11-27 21:57:35.692] [info]  🎒 BACKEND REPORTED:  80.56%
+
+[2026-11-27 21:57:35.693] [info]  🚧 UPSCAYL_PROGRESS:  80.56%
+
+[2026-11-27 21:57:35.747] [info]  83.33%
+
+[2026-11-27 21:57:35.747] [info]  🎒 BACKEND REPORTED:  83.33%
+
+[2026-11-27 21:57:35.748] [info]  🚧 UPSCAYL_PROGRESS:  83.33%
+
+[2026-11-27 21:57:35.799] [info]  86.11%
+
+[2026-11-27 21:57:35.799] [info]  🎒 BACKEND REPORTED:  86.11%
+
+[2026-11-27 21:57:35.800] [info]  🚧 UPSCAYL_PROGRESS:  86.11%
+
+[2026-11-27 21:57:35.851] [info]  88.89%
+
+[2026-11-27 21:57:35.852] [info]  🎒 BACKEND REPORTED:  88.89%
+
+[2026-11-27 21:57:35.853] [info]  🚧 UPSCAYL_PROGRESS:  88.89%
+
+[2026-11-27 21:57:35.903] [info]  91.67%
+
+[2026-11-27 21:57:35.904] [info]  🎒 BACKEND REPORTED:  91.67%
+
+[2026-11-27 21:57:35.905] [info]  🚧 UPSCAYL_PROGRESS:  91.67%
+
+[2026-11-27 21:57:35.956] [info]  94.44%
+
+[2026-11-27 21:57:35.956] [info]  🎒 BACKEND REPORTED:  94.44%
+
+[2026-11-27 21:57:35.957] [info]  🚧 UPSCAYL_PROGRESS:  94.44%
+
+[2026-11-27 21:57:35.972] [info]  97.22%
+
+[2026-11-27 21:57:35.973] [info]  🎒 BACKEND REPORTED:  97.22%
+
+[2026-11-27 21:57:35.973] [info]  🚧 UPSCAYL_PROGRESS:  97.22%
+
+[2026-11-27 21:57:37.756] [info]  100.00%
+
+🙌 Upscayled Successfully!
+
+[2026-11-27 21:57:37.757] [info]  🎒 BACKEND REPORTED:  100.00%
+
+🙌 Upscayled Successfully!
+
+[2026-11-27 21:57:37.758] [info]  🚧 UPSCAYL_PROGRESS:  100.00%
+
+🙌 Upscayled Successfully!
+
+[2026-11-27 21:57:37.795] [info]  💯 Done upscaling
+[2026-11-27 21:57:37.797] [info]  🎒 BACKEND REPORTED:  💯 Done upscaling
+[2026-11-27 21:57:37.797] [info]  upscaledImagePath:  /home/wehttamsnaps/Pictures/Wallpapers/2d33b130-e2cd-48ad-b91b-0186991a72c6_upscayl_4x_high-fidelity-4x.png
+[2026-11-27 21:57:37.797] [info]  💯 UPSCAYL_DONE:  /home/wehttamsnaps/Pictures/Wallpapers/2d33b130-e2cd-48ad-b91b-0186991a72c6_upscayl_4x_high-fidelity-4x.png
