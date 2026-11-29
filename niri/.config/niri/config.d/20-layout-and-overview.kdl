@@ -48,9 +48,9 @@ layout {
     // Drawn around the focused window on the active monitor.
     // With prefer-no-csd, it draws *around* the window geometry.
     focus-ring {
-        off
-        width 1
-        active-color   "#808080"
+        on
+        width 2
+        active-color "#ff375f"
         inactive-color "#505050"
 
         // Gradient alternative (CSS linear-gradient style):
@@ -65,7 +65,7 @@ layout {
         on
         width 4
         active-color "#0a84ff"
-        inactive-color "#d0d0d0"
+        inactive-color "#f69900"
         urgent-color   "#cc4444"
 
         // Pastel rainbow example:
