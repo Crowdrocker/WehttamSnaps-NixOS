@@ -1,48 +1,124 @@
 # WehttamSnaps-NixOS
 
-Personal NixOS configuration and desktop setup for the `Snapspc` host, including Niri, Umbriel, gaming, creative tools, and workstation dotfiles.
+Personal NixOS workstation configuration and desktop setup for the **Snapspc** host.
 
-> **Important:** This repository contains host-specific settings. Review the hardware, user account, filesystems, GPU acceleration, and enabled services before applying it. It is not a generic NixOS installer.
+This repository brings together a flake-based NixOS system configuration, Niri and Umbriel desktop sessions, gaming and creative software, PipeWire audio, AMD graphics support, workstation utilities, and selected dotfiles.
 
-## Automated NixOS configuration installer
+> [!WARNING]
+> This is a host-specific configuration, not a generic NixOS installer. Before applying it to another computer, review the bootloader, user account, storage UUIDs, graphics settings, services, and hardware configuration.
 
-Clone the repository and inspect the configuration before running the interactive installer:
+## Documentation
 
-```sh
+| Guide | Description |
+|---|---|
+| [Installation](docs/INSTALL.md) | Deploy the configuration safely to an existing NixOS installation |
+| [System maintenance](docs/SYSTEM.md) | Flakes, rebuilds, generations, updates, and garbage collection |
+| [Desktop environment](docs/DESKTOP.md) | Niri, Umbriel, iNiR, SDDM, portals, and Wayland |
+| [Hardware and graphics](docs/HARDWARE.md) | AMD graphics, GPU selection, monitors, and hardware checks |
+| [Gaming](docs/GAMING.md) | Steam, Proton, GameMode, MangoHud, Vulkan, and launchers |
+| [Audio](docs/AUDIO.md) | PipeWire, Bluetooth, routing, and troubleshooting |
+| [Storage](docs/STORAGE.md) | Host-specific mount points and safe filesystem changes |
+| [Applications](docs/APPLICATIONS.md) | Creative, desktop, Flatpak, and workstation applications |
+| [Dotfiles](docs/DOTFILES.md) | Repository layout and configuration ownership |
+| [Development](docs/DEVELOPMENT.md) | Development tools and optional WS Control Center integration |
+| [WS Control Center add-on](docs/WS-CONTROL-CENTER.md) | Optional companion app: features, setup, NixOS build notes, and safety boundaries |
+| [Troubleshooting](docs/TROUBLESHOOTING.md) | Diagnostics and recovery procedures |
+| [Configuration map](docs/CONFIGURATION-MAP.md) | Where each feature is configured |
+| [Repository audit notes](docs/AUDIT-NOTES.md) | Items to verify in the current source before the next rebuild |
+| [Changelog](docs/CHANGELOG.md) | Documentation and configuration change notes |
+
+## Quick start
+
+Clone the repository and inspect the host configuration before making changes:
+
+```bash
 git clone https://github.com/Crowdrocker/WehttamSnaps-NixOS.git
 cd WehttamSnaps-NixOS
-less etc/nixos/configuration.nix
+
 less etc/nixos/flake.nix
+less etc/nixos/configuration.nix
+less etc/nixos/modules/filesystems.nix
+
+./install.sh --help
 ./install.sh --dry-run
+```
+
+If the target is the intended `Snapspc` machine and the dry run looks correct:
+
+```bash
 ./install.sh
 ```
 
-The installer runs as your normal user and requests `sudo` only for privileged operations. It:
+The installer asks before copying files and asks separately before running `nixos-rebuild switch`. Read [Installation](docs/INSTALL.md) before proceeding.
 
-- Copies `etc/nixos/` into `/etc/nixos/` (or a destination you specify).
-- Preserves the target machine's existing `hardware-configuration.nix`, generating one if absent.
-- Makes a timestamped backup of an existing destination before copying.
-- Does not delete unrelated files from the destination.
-- Asks separately before copying and before activating the system with `nixos-rebuild switch`.
+## What the installer does
 
-Useful options:
+`install.sh` is a configuration deployment helper for an **already-installed NixOS system**. It does not partition disks or install NixOS from an ISO.
 
-```sh
-./install.sh --dry-run
-./install.sh --no-rebuild
-./install.sh --host Snapspc --destination /etc/nixos
-./install.sh --help
+- Copies `etc/nixos/` to `/etc/nixos/` (or a chosen destination).
+- Preserves the destination machine's `hardware-configuration.nix`.
+- Creates a timestamped backup of an existing destination.
+- Does not delete unrelated destination files.
+- Requests confirmation before copying and before activating the configuration.
+- Supports `--dry-run` and `--no-rebuild`.
+
+## Repository structure
+
+```text
+WehttamSnaps-NixOS/
+├── docs/                    # Project documentation
+├── etc/nixos/
+│   ├── flake.nix            # Flake inputs and Snapspc host output
+│   ├── configuration.nix    # Main system configuration and imports
+│   └── modules/             # Reusable feature modules
+├── niri/.config/niri/       # Niri configuration
+├── umbriel/.config/umbriel/ # Umbriel configuration
+├── fastfetch/               # Fastfetch configuration
+├── ghostty/                 # Ghostty configuration
+├── goverlay/                # GOverlay configuration
+├── rofi/                    # Rofi configuration
+├── starship/                # Starship configuration
+├── wehttamsnaps/            # Project-specific user configuration
+├── usr/                     # Supporting system-level files
+└── install.sh               # Interactive NixOS configuration deployer
 ```
 
-For details, safety notes, manual recovery, and WS Control Center steps, see [docs/INSTALL.md](docs/INSTALL.md).
+The exact set of files can evolve. Use the repository tree as the source of truth.
 
-## WS Control Center on NixOS
+## Host profile
 
-This configuration includes a development shell for [WS Control Center](https://github.com/Crowdrocker/WS-Control-Center), a Linux-focused Tauri v2 desktop app for game libraries, Mod Organizer 2/Proton diagnostics, local Ollama, OBS, dotfile backup, and system tools.
+The current flake exports `nixosConfigurations.Snapspc` for `x86_64-linux`. The configuration sets the hostname through `hostName`, uses the `wehttamsnaps` account, defaults the display manager to the Umbriel session, and includes Niri and KDE Plasma as selectable desktop sessions.
 
-- [WS Control Center on NixOS: setup, development, and troubleshooting](docs/WS-CONTROL-CENTER.md)
-- NixOS Tauri development shell: [`etc/nixos/modules/Tauri.nix`](etc/nixos/modules/Tauri.nix)
-- Ollama system service: [`etc/nixos/modules/ollama.nix`](etc/nixos/modules/ollama.nix)
-- Upstream application source: [Crowdrocker/WS-Control-Center](https://github.com/Crowdrocker/WS-Control-Center)
+The current configuration also includes:
+- Nixpkgs `nixos-unstable`.
+- Umbriel, iNiR, and Luciole flake inputs.
+- NetworkManager and systemd-boot.
+- PipeWire, Bluetooth, and audio utilities.
+- AMD graphics and gaming support.
+- Steam, GameMode, MangoHud, and game launchers.
+- Creative applications and Flatpak support.
+- An Ollama service configured with the ROCm package.
+- A Tauri development shell for WS Control Center.
 
-The app source remains in its own repository; the NixOS repo supplies the development environment and system-level Ollama service. Follow the guide to clone the app and use it with this configuration.
+See the individual guides and Nix files before changing any of these components.
+
+## Important safety notes
+
+1. Never copy another computer's `hardware-configuration.nix` onto this host.
+2. Review every UUID and mount point in `etc/nixos/modules/filesystems.nix`.
+3. Keep a known-good NixOS generation available before changing boot or graphics settings.
+4. Do not publish passwords, API tokens, private keys, or personal credentials in this repository.
+5. Keep the flake lockfile under version control; update inputs deliberately.
+6. Test changes with `nix flake check` and a build before activating where practical.
+
+## Related projects
+
+- [WS Control Center](https://github.com/Crowdrocker/WS-Control-Center) — companion Tauri desktop application.
+- [Niri](https://github.com/niri-wm/niri)
+- [Umbriel](https://github.com/noctalia-dev/umbriel)
+- [iNiR](https://github.com/snowarch/inir)
+- [Luciole](https://github.com/noctalia-dev/luciole)
+
+## License
+
+See [LICENSE](LICENSE). The repository currently declares GPL-3.0.

@@ -1,270 +1,123 @@
-# WS Control Center on NixOS
+# Optional add-on: WS Control Center
 
-This guide connects the WS Control Center desktop app to the `WehttamSnaps-NixOS` configuration. The application source is maintained separately at [Crowdrocker/WS-Control-Center](https://github.com/Crowdrocker/WS-Control-Center); this repository provides the Tauri development shell and can run the app's optional Ollama backend as a NixOS service.
+[WS Control Center](https://github.com/Crowdrocker/WS-Control-Center) is an optional companion desktop application for the WehttamSnaps workstation. It is maintained separately from this NixOS configuration.
 
-## What this integration provides
+<badge>Optional</badge>
 
-- A Nix development shell with Rust/Cargo, Node.js, Tauri's Linux build libraries, and the `xz` library needed by the Tauri CLI's native Node binding.
-- An optional Ollama system service configured in [`../etc/nixos/modules/ollama.nix`](../etc/nixos/modules/ollama.nix).
-- A documented source checkout/build workflow for the upstream Tauri application.
+You do **not** need WS Control Center to install or use WehttamSnaps-NixOS. It does not replace NixOS modules, Niri, Umbriel, system settings, or the install script. Treat it as an extra user application that can be installed when its features are useful.
 
-This does **not** vendor or automatically install the application source into the NixOS repository. Keeping the app in its own repository lets it be cloned, updated, and developed independently.
+## What it provides
 
-## Requirements and compatibility
+The current project README describes it as a local-first Tauri v2 desktop application for Linux gaming and creator workflows.
 
-- NixOS with flakes enabled for applying the system configuration. `nix-shell` can also evaluate the existing shell file in legacy mode.
-- A graphical Linux session (Wayland or X11) and the system libraries supplied by `etc/nixos/modules/Tauri.nix`.
-- Network access for cloning the source and fetching Rust/Node dependencies on the first build.
+| Feature | Purpose |
+|---|---|
+| Steam library | Read-only scan of standard Steam locations and registered libraries for installed game manifests |
+| App launcher | Save selected executable paths and launch them directly after confirmation |
+| MO2 / Proton diagnostics | Inspect compatibility components and provide setup guidance; does not install or modify Proton prefixes |
+| Ollama assistant | Connect to a local Ollama API at `127.0.0.1:11434`; chat history is held in memory |
+| Dotfile backup | Preview selected home-directory files and back them up to an existing GitHub repository after confirmation |
+| System tools | Display local OS, kernel, CPU, memory, and uptime information |
+| OBS integration | Read OBS/WebSocket version, current program scene, and scene list from the local WebSocket server |
 
-WS Control Center is a Linux-focused Tauri v2 application. Its README identifies Arch Linux as the primary target; other Linux distributions may work. NixOS has been used to build and launch the app with this repository's shell. Some app guidance—especially Mod Organizer 2 setup—is Arch-specific and should be treated as diagnostic notes rather than NixOS installation instructions.
+Feature availability and safety behavior can change as the companion project evolves. Consult its own README before using a feature.
 
-## 1. Apply or verify the NixOS configuration
+## What it does not do
 
-The flake's host is named `Snapspc`. From the root of this repository, inspect the configuration and apply it with:
+The current project README explicitly describes several boundaries:
 
-```sh
-sudo nixos-rebuild switch --flake ./etc/nixos#Snapspc
-```
+- It does not install packages or automatically configure MO2, Proton, Wine, or game prefixes.
+- It does not provide OBS scene switching, recording, or streaming controls; the current OBS integration is informational/read-only.
+- It does not connect to a remote OBS host; its OBS integration connects to `127.0.0.1`.
+- It does not execute shell commands through its application launcher.
+- It does not automatically synchronize the entire home directory.
+- It does not scan selected dotfile contents for secrets. Review selected files before backing them up.
+- It does not require Ollama; the assistant is an optional local integration.
 
-If the repo has been copied to `/etc/nixos` instead, the equivalent is:
+These boundaries are important: do not assume the app can perform an action just because it displays information about that subsystem.
 
-```sh
-sudo nixos-rebuild switch --flake /etc/nixos#Snapspc
-```
+## Relationship to this NixOS repository
 
-Review the proposed changes before confirming. The configuration is tailored to its author's machine; do not apply it blindly to another host.
+The projects have separate responsibilities:
 
-## 2. Clone WS Control Center
+| Repository | Responsibility |
+|---|---|
+| `WehttamSnaps-NixOS` | NixOS system configuration, desktop environment, hardware support, services, and dotfile source |
+| `WS-Control-Center` | Optional Tauri desktop application and its own app-level integrations |
 
-For example, keep the application in `~/Projects`:
+The NixOS repository includes `etc/nixos/modules/Tauri.nix`, a development shell for building Tauri applications. It is a developer convenience, not an application installer and not a runtime dependency of the NixOS system.
 
-```sh
-mkdir -p ~/Projects
-cd ~/Projects
-git clone https://github.com/Crowdrocker/WS-Control-Center.git
-cd WS-Control-Center
-```
+The NixOS configuration also has an optional Ollama service module. You may run WS Control Center without enabling Ollama; the assistant feature simply will not be available until a local Ollama service is installed and running.
 
-You can choose another checkout location; use that path in the shell commands below.
+## Build on NixOS
 
-## 3. Enter the Tauri development shell
+The companion application's README lists Node.js LTS, npm, Rust stable/Cargo, WebKitGTK 4.1, and a C/C++ toolchain among its development requirements. On NixOS, use the repository's Tauri development shell where practical.
 
-From the app directory, load the shell file from this NixOS repository:
+From a clone of the NixOS repository:
 
-```sh
+```bash
 nix-shell /path/to/WehttamSnaps-NixOS/etc/nixos/modules/Tauri.nix
 ```
 
-For example, if the NixOS repository is checked out at `~/Projects/WehttamSnaps-NixOS`:
+Then, in the separate WS Control Center repository:
 
-```sh
-nix-shell ~/Projects/WehttamSnaps-NixOS/etc/nixos/modules/Tauri.nix
+```bash
+git clone https://github.com/Crowdrocker/WS-Control-Center.git
+cd WS-Control-Center
+npm ci
+npm run tauri dev
 ```
 
-The shell file is a `mkShell` development environment, not a NixOS module. Do not add `Tauri.nix` to the `imports` list in `configuration.nix` or the flake's `modules` list. Changing this shell does not require `nixos-rebuild`.
+Build:
 
-## 4. Install frontend dependencies and run the app
-
-Inside the project directory and the Nix shell:
-
-```sh
-npm ci
+```bash
 npm run build
-npm run tauri dev
+npm run tauri build
 ```
 
-`npm ci` installs the locked dependencies from `package-lock.json`; it does not change the lockfile. If npm reports that the esbuild install script needs approval, review and approve that dependency, then rebuild it:
+The app's release outputs are written under `src-tauri/target/release/`. Bundle formats depend on the host and available packaging tools. Inspect the generated files before attempting installation.
 
-```sh
-npm install-scripts ls
-npm install-scripts approve esbuild
-npm rebuild esbuild
+> [!NOTE]
+> The companion README documents Arch Linux and Debian/Ubuntu prerequisite commands. Do not run those distribution-specific package-manager commands on NixOS. Use Nix-provided development dependencies instead.
+
+## Optional integrations
+
+### Ollama
+
+The application expects a local Ollama API at:
+
+```text
+http://127.0.0.1:11434
 ```
 
-Only approve install scripts for dependencies you trust. Do not remove `package-lock.json` as a first response to an install warning.
+If using the NixOS repository's Ollama module, check the service:
 
-The first Tauri run downloads and compiles Rust crates and can take a while. Keep the terminal and shell open while developing. To make a release build without installer bundles:
-
-```sh
-npm run tauri build -- --no-bundle
-```
-
-The executable is produced under `src-tauri/target/release/`.
-
-## Reopen after closing
-
-If you previously opened the app through the development server, enter the Tauri shell and run it again:
-
-```sh
-cd /home/wehttamsnaps/Projects/WS-Control-Center
-nix-shell /home/wehttamsnaps/Projects/WehttamSnaps-NixOS/etc/nixos/modules/Tauri.nix
-npm run tauri dev
-```
-
-Adjust both paths if you cloned the repositories elsewhere. This method keeps the app in development mode and reflects source changes after a restart.
-
-## Permanent application-menu entry
-
-To launch the already-built release executable from the desktop application menu, first build it:
-
-```sh
-cd /home/wehttamsnaps/Projects/WS-Control-Center
-nix-shell /home/wehttamsnaps/Projects/WehttamSnaps-NixOS/etc/nixos/modules/Tauri.nix
-npm ci
-npm run tauri build -- --no-bundle
-```
-Or
-
-```sh
-cd /home/wehttamsnaps/WS-Control-Center
-nix-shell /etc/nixos/modules/Tauri.nix
-npm ci
-npm run tauri build -- --no-bundle
-```
-Create a launcher wrapper. The wrapper enters the Nix shell so the Tauri executable can find native NixOS libraries:
-
-```sh
-mkdir -p ~/.local/bin ~/.local/share/applications
-cat > ~/.local/bin/ws-control-center <<'EOF'
-#!/usr/bin/env bash
-exec nix-shell /home/wehttamsnaps/Projects/WehttamSnaps-NixOS/etc/nixos/modules/Tauri.nix --run \
-  'exec /home/wehttamsnaps/Projects/WS-Control-Center/src-tauri/target/release/ws-control-center'
-EOF
-chmod +x ~/.local/bin/ws-control-center
-```
-
-Create the desktop entry:
-
-```sh
-cat > ~/.local/share/applications/ws-control-center.desktop <<'EOF'
-[Desktop Entry]
-Type=Application
-Name=WS Control Center
-Comment=Local workstation control center
-Exec=/home/wehttamsnaps/.local/bin/ws-control-center
-Icon=applications-system
-Terminal=false
-Categories=Utility;System;
-EOF
-```
-
-Refresh the desktop databases if your session does not show it immediately:
-
-```sh
-update-desktop-database ~/.local/share/applications 2>/dev/null || true
-```
-
-The app should then appear in Niri/Noctalia, Umbriel, or other application launchers and can be pinned in the desktop environment. Verify the executable name if Tauri changes it; the current upstream release target is `ws-control-center`.
-
-Keep the source checkout and release build present because the wrapper launches `target/release/ws-control-center` directly. To update a permanent installation, pull and rebuild the source after entering the Tauri shell.
-
-## Ollama integration
-
-The app can connect to a local Ollama service at `127.0.0.1:11434`. The repository's `ollama.nix` enables the service and currently selects `pkgs.ollama-rocm`, intended for supported AMD hardware. Choose one package that matches the machine/GPU in that module; do not assign multiple `package` values. Check the current NixOS and nixpkgs documentation for hardware-specific ROCm/CUDA setup before changing acceleration options.
-
-After applying the system configuration, check the service and API:
-
-```sh
+```bash
 systemctl status ollama
 curl http://127.0.0.1:11434/api/tags
 ```
 
-If no model is installed, use the configured Ollama tooling to download one, or set `services.ollama.loadModels` in the NixOS module and rebuild. Model downloads can use substantial disk space and memory. In WS Control Center, open **Ollama assistant** and refresh the local model list.
+Download a model using your normal Ollama workflow. Model storage can be large; check available disk space first.
 
-The app sends Ollama requests only when you use that feature. It connects to the local API; it does not provide the Ollama model itself.
+### OBS Studio
 
-## Other optional integrations
+The app's current OBS integration reads information from a local OBS WebSocket server. In OBS, enable the WebSocket server under **Tools → WebSocket Server Settings** and check the configured port (normally `4455`).
 
-- **Steam and games:** install Steam and configure its library paths. The app scans standard Linux Steam locations and configured libraries.
-- **OBS Studio:** enable OBS WebSocket Server in OBS, normally on local port `4455`; configure the connection in the app.
-- **GitHub dotfile backup:** install and authenticate GitHub CLI (`gh auth login`). The app works with an existing repository and asks for confirmation before backup writes.
-- **Mod Organizer 2 / Proton:** the app reports diagnostics; its setup guidance is Arch-oriented and does not install these tools for NixOS.
+The application README says it connects only to `127.0.0.1`. It currently reports the current scene and scene list; it does not switch scenes or control streaming/recording.
 
-These integrations are optional. The frontend/dashboard can build without Steam, Ollama, OBS, or GitHub CLI, but their corresponding live features need the relevant local service or application.
+### GitHub dotfile backup
 
-## Troubleshooting
+The dotfile backup feature uses GitHub CLI authentication and an existing repository. The app previews selected files and requires confirmation before creating a commit. The README documents per-file and total size limits, and warns that file contents are not scanned for secrets.
 
-### `nix develop` says there is no `flake.nix`
+Before confirming a backup:
+1. Review every selected file.
+2. Remove tokens, passwords, private keys, and other secrets.
+3. Confirm the destination repository and its visibility.
+4. Keep a separate backup of important files.
 
-The WS Control Center source repository does not currently define a development flake. Use the NixOS repository's shell explicitly:
+## Updates and support
 
-```sh
-nix-shell /path/to/WehttamSnaps-NixOS/etc/nixos/modules/Tauri.nix
-```
+Update WS Control Center from its own Git repository and follow that repository's README and release notes. Updating this NixOS repository does not automatically update the app, and updating the app does not automatically change the NixOS system.
 
-### Tauri CLI says `Cannot find native binding` and mentions `liblzma.so.5`
-
-This is a dynamic library lookup failure, not necessarily a missing npm optional dependency. The Tauri shell includes `xz` and adds its library path for the native CLI binding. Exit and re-enter the shell after changing it:
-
-```sh
-exit
-nix-shell /path/to/WehttamSnaps-NixOS/etc/nixos/modules/Tauri.nix
-npm run tauri dev
-```
-
-Avoid deleting the lockfile or reinstalling all dependencies unless the actual error indicates a broken installation.
-
-### Tauri reports missing WebKitGTK, `pkg-config`, or linker libraries
-
-Confirm you entered the Nix shell and that the `Tauri.nix` file includes the Tauri Linux prerequisites. Run `pkg-config --modversion webkit2gtk-4.1` inside the shell; if it fails, verify the `webkitgtk_4_1` package is present and the shell evaluates successfully.
-
-### The permanent launcher cannot find the executable
-
-Confirm the executable exists:
-
-```sh
-ls -l /home/wehttamsnaps/Projects/WS-Control-Center/src-tauri/target/release/ws-control-center
-```
-
-If you changed the source location, update both the wrapper's `nix-shell` path and executable path. Then set the wrapper executable and refresh the desktop databases:
-
-```sh
-chmod +x ~/.local/bin/ws-control-center
-update-desktop-database ~/.local/share/applications 2>/dev/null || true
-```
-
-### Ollama does not connect or shows no models
-
-Check `systemctl status ollama`, then query `http://127.0.0.1:11434/api/tags`. Verify the service is enabled, a model is available, and the app is using the local default address. GPU acceleration depends on the selected Ollama package and hardware support; the CPU option is a fallback when GPU support is not configured.
-
-### The app opens but Linux integrations show missing items
-
-The app's system and game checks are read-only and use Linux paths/services. Confirm Steam library configuration, executable paths, OBS WebSocket settings, or GitHub CLI authentication as applicable. Arch-specific setup instructions in the app are not automatically portable to NixOS.
-
-### Dotfile Synce
-
-For application files, add it to the repo under a package directory and let GNU Stow manage it? However, source builds should generally stay outside dotfiles. For `/etc/nixos`, do not use Stow: keep it in your Git repo and copy it to `/etc/nixos` with your existing installer.
-
-A recommended layout:
-
-```text
-WehttamSnaps-NixOS/
-├── etc/nixos/        # NixOS configuration
-├── ws-control-center/
-│   └── .local/bin/ws-control-center
-└── install.sh
-```
-
-And for `/etc/nixos` sync:
-
-```bash
-sudo rsync -a --delete \
-  --exclude='hardware-configuration.nix' \
-  ./etc/nixos/ /etc/nixos/
-```
-
-The executable build can remain at:
-
-```text
-~/WS-Control-Center/src-tauri/target/release/ws-control-center
-```
-
-Use `git` for `/etc/nixos` and Stow only for user dotfiles. Avoid putting generated Rust/Node build directories in dotfiles.
-
-## Useful links
-
-- [WS Control Center source and upstream README](https://github.com/Crowdrocker/WS-Control-Center)
-- [Tauri v2 Linux prerequisites](https://v2.tauri.app/start/prerequisites/#linux)
-- [NixOS configuration flake](../etc/nixos/flake.nix)
-- [Tauri development shell](../etc/nixos/modules/Tauri.nix)
-- [Ollama NixOS module](../etc/nixos/modules/ollama.nix)
+- [WS Control Center source and instructions](https://github.com/Crowdrocker/WS-Control-Center)
+- [NixOS system documentation](../README.md)

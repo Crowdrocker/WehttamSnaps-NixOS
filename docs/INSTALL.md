@@ -1,83 +1,144 @@
 # Installing WehttamSnaps-NixOS
 
-This installer deploys the repository's NixOS configuration to a running NixOS machine. It is deliberately interactive and preserves the machine-generated hardware configuration. It does **not** install NixOS onto a blank disk, partition drives, or automatically stow every repository directory into your home folder.
+This guide deploys the repository's NixOS configuration to an **already-installed NixOS machine**. It is not an ISO installer and does not partition or format disks.
 
 ## Before you start
 
-1. Run this only on a NixOS system with `sudo`, `rsync`, `nixos-rebuild`, and Nix available.
-2. Clone this repository and inspect `etc/nixos/flake.nix`, `etc/nixos/configuration.nix`, and the modules they import.
-3. Confirm that the target machine is compatible. The current flake defines the `Snapspc` host and the configuration has host-specific user, boot, GPU, and system settings.
-4. Keep a backup of important data. The script backs up `/etc/nixos`, but it does not back up personal files or guarantee recovery from a misconfigured system.
+- Confirm that the target is NixOS and that you have working `sudo` access.
+- Ensure `nix`, `nixos-rebuild`, `rsync`, and `sudo` are available.
+- Back up important personal data separately. The installer only backs up the NixOS configuration destination.
+- Inspect `etc/nixos/flake.nix`, `etc/nixos/configuration.nix`, all imported modules, and especially `modules/filesystems.nix`.
+- Confirm that the target hardware and storage layout match the `Snapspc` configuration, or adapt it first.
 
-## Preview and install
+## Clone and inspect
 
-```sh
+```bash
 git clone https://github.com/Crowdrocker/WehttamSnaps-NixOS.git
 cd WehttamSnaps-NixOS
+
+less etc/nixos/flake.nix
+less etc/nixos/configuration.nix
+less etc/nixos/modules/filesystems.nix
+./install.sh --help
+```
+
+## Dry run first
+
+```bash
 ./install.sh --dry-run
+```
+
+The dry run prints the proposed synchronization. It does not copy files or run a rebuild.
+
+## Install interactively
+
+```bash
 ./install.sh
 ```
 
-The dry run prints the proposed synchronization and does not change files or rebuild. For an alternate flake host or destination:
+Run this as your normal user, **not** with `sudo`. The script invokes `sudo` only for privileged operations.
 
-```sh
-./install.sh --host Snapspc --destination /etc/nixos
-```
+The script:
+1. Checks that it is running on NixOS.
+2. Checks the required commands and selected flake host.
+3. Shows the source, destination, and host name.
+4. Requests confirmation before copying.
+5. Creates a timestamped backup if the destination already exists.
+6. Synchronizes `etc/nixos/` while excluding the destination `hardware-configuration.nix` and `.git`.
+7. Generates a local hardware configuration only if the destination does not already have one.
+8. Requests separate confirmation before running `nixos-rebuild switch`.
 
-To copy the configuration but decide about activation later:
+The sync does not use `--delete`; unrelated files already in the destination are not removed.
 
-```sh
+## Installer options
+
+```bash
+./install.sh --dry-run
 ./install.sh --no-rebuild
+./install.sh --host Snapspc --destination /etc/nixos
+./install.sh --help
 ```
 
-The installer copies the contents of `etc/nixos/` to the destination without deleting unrelated destination files. It excludes the repository's `hardware-configuration.nix` and `.git` metadata. If the destination already has a hardware configuration, it remains untouched. If none exists, the installer asks NixOS to generate one for the local machine after copying the configuration.
+- `--dry-run`: preview the sync without changing files.
+- `--no-rebuild`: copy the configuration but leave activation for later.
+- `--host NAME`: select a host declared under `nixosConfigurations` in the flake.
+- `--destination PATH`: choose where the NixOS configuration is copied.
+- `--help`: print usage.
 
-Before the copy, the script asks for confirmation and creates a timestamped backup directory such as `/etc/nixos.backup.20261128-120000`. It asks separately before running `nixos-rebuild switch`, which builds and activates the chosen flake host. Read the output and do not proceed if it proposes unexpected settings.
+## Apply manually
 
-## Manual activation
+If you used `--no-rebuild`, inspect the copied files and activate manually:
 
-After reviewing the files, apply them manually with:
-
-```sh
+```bash
 sudo nixos-rebuild switch --flake /etc/nixos#Snapspc \
   --option experimental-features "nix-command flakes"
 ```
 
-If you selected a custom destination or host, replace `/etc/nixos` and `Snapspc` accordingly.
+Replace `/etc/nixos` and `Snapspc` if you selected a different destination or host.
 
-## If the rebuild fails
+You can also build without switching first:
 
-The installer does not automatically roll back the file copy if Nix evaluation or activation fails; the timestamped backup remains available. To restore the saved config (replace the timestamp with the actual backup directory):
+```bash
+sudo nixos-rebuild build --flake /etc/nixos#Snapspc \
+  --option experimental-features "nix-command flakes"
+```
 
-```sh
+## Backup and recovery
+
+The installer creates a backup beside the destination, for example:
+
+```text
+/etc/nixos.backup.20261128-120000
+```
+
+If the new configuration fails to evaluate or activate, the backup remains available. The installer does not automatically roll back the copied files.
+
+To restore a backup, replace the timestamp with the actual directory name:
+
+```bash
 sudo mv /etc/nixos /etc/nixos.failed
 sudo cp -a /etc/nixos.backup.TIMESTAMP /etc/nixos
 ```
 
-Then use a known-good generation from the boot menu or run `sudo nixos-rebuild switch --rollback` where appropriate. Avoid deleting the backup until the system has booted successfully and the new generation is verified.
+Then boot a known-good generation from the boot menu, or use a rollback when appropriate:
 
-## What the installer does not do
+```bash
+sudo nixos-rebuild switch --rollback
+```
 
-- It does not partition or format disks and is not an ISO/first-boot installer.
-- It does not overwrite your generated hardware configuration.
-- It does not remove extra files from `/etc/nixos`.
-- It does not stow dotfiles or move existing home-directory files.
-- It does not automatically install the WS Control Center application binary. To build and run the app from source on NixOS, follow [WS Control Center on NixOS](WS-CONTROL-CENTER.md).
+Do not delete the backup until the machine has booted successfully and the new generation has been verified.
 
-## Troubleshooting
+## What this installer does not do
+
+- Install NixOS onto a blank disk.
+- Partition, format, encrypt, or resize drives.
+- Replace the destination machine's generated `hardware-configuration.nix`.
+- Remove unrelated files from the destination.
+- Automatically deploy every user dotfile into `$HOME`.
+- Install the WS Control Center application binary.
+
+For WS Control Center, see [WS Control Center on NixOS](WS-CONTROL-CENTER.md).
+
+## Common errors
 
 ### `rsync` is missing
 
-Install it temporarily with Nix, then rerun the script:
+Temporarily provide it with Nix:
 
-```sh
+```bash
 nix shell nixpkgs#rsync
 ```
 
-### Flake input evaluation or download fails
+Then rerun the installer.
 
-Check network access, verify flake support, and retry. The rebuild command enables `nix-command` and `flakes` for that invocation. Do not edit the lockfile unless you intend to update flake inputs.
+### The host does not exist
 
-### Host does not exist
+Check the output name in `etc/nixos/flake.nix`. The current declared host is `Snapspc`.
 
-Run `./install.sh --help` and inspect `etc/nixos/flake.nix`. The `--host` value must match a name under `nixosConfigurations` in that file.
+### The flake cannot download inputs
+
+Check network connectivity and retry. Avoid deleting or regenerating `flake.lock` as a first troubleshooting step.
+
+### The rebuild fails
+
+Read the first evaluation or build error carefully. Check the backup and use a known-good boot generation if needed. See [Troubleshooting](TROUBLESHOOTING.md).

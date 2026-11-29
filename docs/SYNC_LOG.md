@@ -1,3 +1,0 @@
-- **2026-11-27 23:19:30**: Added umbriel,
-- **2026-11-27 23:25:24**: Added niri,
-- **2026-11-27 23:35:11**: Added ghostty,fontconfig,fastfetch,goverlay,kate,luciole,MangoHud,wehttamsnaps,Upscayl,starship,rofi,
