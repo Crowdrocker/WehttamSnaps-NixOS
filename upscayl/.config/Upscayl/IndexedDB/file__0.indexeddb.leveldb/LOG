@@ -1,6 +1,7 @@
-2026/11/27-21:55:54.134 5309 Creating DB /home/wehttamsnaps/.config/Upscayl/IndexedDB/file__0.indexeddb.leveldb since it was missing.
-2026/11/27-21:55:54.139 5309 Reusing MANIFEST /home/wehttamsnaps/.config/Upscayl/IndexedDB/file__0.indexeddb.leveldb/MANIFEST-000001
-2026/11/27-21:55:54.268 52f3 Level-0 table #5: started
-2026/11/27-21:55:54.269 52f3 Level-0 table #5: 639 bytes OK
-2026/11/27-21:55:54.271 52f3 Delete type=0 #3
-2026/11/27-21:55:54.271 5309 Manual compaction at level-0 from '\x00\x01\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\x02\x00\x00\x00' @ 0 : 0; will stop at (end)
+2026/11/29-02:55:23.548 40086 Reusing MANIFEST /home/wehttamsnaps/.config/Upscayl/IndexedDB/file__0.indexeddb.leveldb/MANIFEST-000001
+2026/11/29-02:55:23.548 40086 Recovering log #4
+2026/11/29-02:55:23.548 40086 Reusing old log /home/wehttamsnaps/.config/Upscayl/IndexedDB/file__0.indexeddb.leveldb/000004.log 
+2026/11/29-02:55:23.649 4009e Level-0 table #8: started
+2026/11/29-02:55:23.650 4009e Level-0 table #8: 1601 bytes OK
+2026/11/29-02:55:23.651 4009e Delete type=0 #4
+2026/11/29-02:55:23.651 4009d Manual compaction at level-0 from '\x00\x03\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\x04\x00\x00\x00' @ 0 : 0; will stop at (end)

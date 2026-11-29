@@ -302,3 +302,861 @@
 [2026-11-27 21:57:37.797] [info]  🎒 BACKEND REPORTED:  💯 Done upscaling
 [2026-11-27 21:57:37.797] [info]  upscaledImagePath:  /home/wehttamsnaps/Pictures/Wallpapers/2d33b130-e2cd-48ad-b91b-0186991a72c6_upscayl_4x_high-fidelity-4x.png
 [2026-11-27 21:57:37.797] [info]  💯 UPSCAYL_DONE:  /home/wehttamsnaps/Pictures/Wallpapers/2d33b130-e2cd-48ad-b91b-0186991a72c6_upscayl_4x_high-fidelity-4x.png
+[2026-11-29 02:55:23.287] [info]  🆙 Upscayl version: 2.15.0 FOSS
+[2026-11-29 02:55:23.289] [info]  🚀 UPSCAYL EXEC PATH:  /nix/store/wmlql8b58nm9a172rr4ysk3d0nqva4ph-upscayl-2.15.0-extracted/resources/bin/upscayl-bin
+[2026-11-29 02:55:23.289] [info]  🚀 MODELS PATH:  /nix/store/wmlql8b58nm9a172rr4ysk3d0nqva4ph-upscayl-2.15.0-extracted/resources/models
+[2026-11-29 02:55:23.290] [info]  🚃 App Path:  /nix/store/wmlql8b58nm9a172rr4ysk3d0nqva4ph-upscayl-2.15.0-extracted/resources/app.asar
+[2026-11-29 02:55:23.607] [info]  💻 System Info: {"platform":"linux","release":"7.3.5","arch":"x64","model":"AMD Ryzen 5 9600X 6-Core Processor","cpuCount":12,"gpu":{"active":true,"cudaComputeCapabilityMajor":0,"deviceId":5056,"gpuPreference":0,"vendorId":4098}}
+[2026-11-29 02:55:43.654] [info]  🔄 Resetting image paths
+[2026-11-29 02:56:09.914] [info]  🖼️ Updating Image Path:  /home/wehttamsnaps/Pictures/homework/aiCyberpunk-Images/md_awadua_abc57afb32691c9cd7133a2fa5b04bff94473207.jpg
+[2026-11-29 02:56:09.914] [info]  📄 Selected File Path:  /home/wehttamsnaps/Pictures/homework/aiCyberpunk-Images/md_awadua_abc57afb32691c9cd7133a2fa5b04bff94473207.jpg
+[2026-11-29 02:56:09.915] [info]  🎒 BACKEND REPORTED:  🖼️ Updating Image Path:  /home/wehttamsnaps/Pictures/homework/aiCyberpunk-Images/md_awadua_abc57afb32691c9cd7133a2fa5b04bff94473207.jpg
+[2026-11-29 02:56:09.916] [info]  🖼 Selected Image Path:  /home/wehttamsnaps/Pictures/homework/aiCyberpunk-Images/md_awadua_abc57afb32691c9cd7133a2fa5b04bff94473207.jpg
+[2026-11-29 02:56:09.916] [info]  📁 Selected Image Directory:  /home/wehttamsnaps/Pictures/homework/aiCyberpunk-Images
+[2026-11-29 02:56:09.916] [info]  🖼 imagePath:  /home/wehttamsnaps/Pictures/homework/aiCyberpunk-Images/md_awadua_abc57afb32691c9cd7133a2fa5b04bff94473207.jpg
+[2026-11-29 02:56:09.916] [info]  🔤 Extension:  jpg
+[2026-11-29 02:56:09.919] [info]  🎒 BACKEND REPORTED:  📄 Selected File Path:  /home/wehttamsnaps/Pictures/homework/aiCyberpunk-Images/md_awadua_abc57afb32691c9cd7133a2fa5b04bff94473207.jpg
+[2026-11-29 02:56:37.085] [info]  🔄 Resetting Upscaled Image Path
+[2026-11-29 02:56:37.086] [info]  📢 Upscayl Command:  [
+  '-i',
+  '/home/wehttamsnaps/Pictures/homework/aiCyberpunk-Images/md_awadua_abc57afb32691c9cd7133a2fa5b04bff94473207.jpg',
+  '-o',
+  '/home/wehttamsnaps/Pictures/homework/aiCyberpunk-Images/md_awadua_abc57afb32691c9cd7133a2fa5b04bff94473207_upscayl_5x_upscayl-standard-4x.png',
+  '-s',
+  '5',
+  '-m',
+  '/nix/store/wmlql8b58nm9a172rr4ysk3d0nqva4ph-upscayl-2.15.0-extracted/resources/models',
+  '-n',
+  'upscayl-standard-4x',
+  '-f',
+  'png'
+]
+[2026-11-29 02:56:37.091] [info]  🛑 Updating Stopped:  false
+[2026-11-29 02:56:37.092] [info]  🏁 DOUBLE_UPSCAYL
+[2026-11-29 02:56:37.092] [info]  🎒 BACKEND REPORTED:  📢 Upscayl Command:  -i,/home/wehttamsnaps/Pictures/homework/aiCyberpunk-Images/md_awadua_abc57afb32691c9cd7133a2fa5b04bff94473207.jpg,-o,/home/wehttamsnaps/Pictures/homework/aiCyberpunk-Images/md_awadua_abc57afb32691c9cd7133a2fa5b04bff94473207_upscayl_5x_upscayl-standard-4x.png,-s,5,-m,/nix/store/wmlql8b58nm9a172rr4ysk3d0nqva4ph-upscayl-2.15.0-extracted/resources/models,-n,upscayl-standard-4x,-f,png
+[2026-11-29 02:56:37.093] [info]  🎒 BACKEND REPORTED:  🛑 Updating Stopped:  false
+[2026-11-29 02:56:37.098] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  🚀 Starting Upscayl - Copyright © 2024
+
+[2026-11-29 02:56:37.099] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  ✨ Detected scale x4
+✨ Using the default scale x4
+
+[2026-11-29 02:56:37.131] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  [0 AMD Radeon RX 7600 (RADV NAVI33)]  queueC=1[4]  queueG=0[1]  queueT=0[1]
+[0 AMD Radeon RX 7600 (RADV NAVI33)]  bugsbn1=0  bugbilz=0  bugcopc=0  bugihfa=0
+[0 AMD Radeon RX 7600 (RADV NAVI33)]  fp16-p/s/a=1/1/1  int8-p/s/a=1/1/1
+[0 AMD Radeon RX 7600 (RADV NAVI33)]  subgroup=64  basic=1  vote=1  ballot=1  shuffle=1
+
+[2026-11-29 02:56:38.062] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  0.00%
+
+[2026-11-29 02:56:38.330] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  11.11%
+
+[2026-11-29 02:56:38.590] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  22.22%
+
+[2026-11-29 02:56:38.855] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  33.33%
+
+[2026-11-29 02:56:39.117] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  44.44%
+
+[2026-11-29 02:56:39.380] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  55.56%
+
+[2026-11-29 02:56:39.495] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  66.67%
+
+[2026-11-29 02:56:39.608] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  77.78%
+
+[2026-11-29 02:56:39.721] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  88.89%
+
+[2026-11-29 02:56:39.722] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  🏞️ Resizing image according to output scale
+
+[2026-11-29 02:56:39.747] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  🏞️ Scaled image from 600x480 to 3000x2400
+
+[2026-11-29 02:56:40.553] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  100.00%
+
+🙌 Upscayled Successfully!
+
+[2026-11-29 02:56:40.588] [info]  📢 Upscayl Command:  [
+  '-i',
+  '/home/wehttamsnaps/Pictures/homework/aiCyberpunk-Images/md_awadua_abc57afb32691c9cd7133a2fa5b04bff94473207_upscayl_5x_upscayl-standard-4x.png',
+  '-o',
+  '/home/wehttamsnaps/Pictures/homework/aiCyberpunk-Images/md_awadua_abc57afb32691c9cd7133a2fa5b04bff94473207_upscayl_5x_upscayl-standard-4x.png',
+  '-s',
+  '5',
+  '-m',
+  '/nix/store/wmlql8b58nm9a172rr4ysk3d0nqva4ph-upscayl-2.15.0-extracted/resources/models',
+  '-n',
+  'upscayl-standard-4x',
+  '-f',
+  'png',
+  '-c',
+  '0'
+]
+[2026-11-29 02:56:40.592] [info]  🚀 Upscaling Second Pass
+[2026-11-29 02:56:40.592] [info]  🎒 BACKEND REPORTED:  📢 Upscayl Command:  -i,/home/wehttamsnaps/Pictures/homework/aiCyberpunk-Images/md_awadua_abc57afb32691c9cd7133a2fa5b04bff94473207_upscayl_5x_upscayl-standard-4x.png,-o,/home/wehttamsnaps/Pictures/homework/aiCyberpunk-Images/md_awadua_abc57afb32691c9cd7133a2fa5b04bff94473207_upscayl_5x_upscayl-standard-4x.png,-s,5,-m,/nix/store/wmlql8b58nm9a172rr4ysk3d0nqva4ph-upscayl-2.15.0-extracted/resources/models,-n,upscayl-standard-4x,-f,png,-c,0
+[2026-11-29 02:56:40.593] [info]  🎒 BACKEND REPORTED:  🚀 Upscaling Second Pass
+[2026-11-29 02:56:40.593] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  🚀 Starting Upscayl - Copyright © 2024
+✨ Detected scale x4
+✨ Using the default scale x4
+
+[2026-11-29 02:56:40.617] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  [0 AMD Radeon RX 7600 (RADV NAVI33)]  queueC=1[4]  queueG=0[1]  queueT=0[1]
+[0 AMD Radeon RX 7600 (RADV NAVI33)]  bugsbn1=0  bugbilz=0  bugcopc=0  bugihfa=0
+[0 AMD Radeon RX 7600 (RADV NAVI33)]  fp16-p/s/a=1/1/1  int8-p/s/a=1/1/1
+[0 AMD Radeon RX 7600 (RADV NAVI33)]  subgroup=64  basic=1  vote=1  ballot=1  shuffle=1
+
+[2026-11-29 02:56:41.540] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  0.00%
+
+[2026-11-29 02:56:41.806] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  0.56%
+
+[2026-11-29 02:56:42.065] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  1.11%
+
+[2026-11-29 02:56:42.326] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  1.67%
+
+[2026-11-29 02:56:42.588] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  2.22%
+
+[2026-11-29 02:56:42.850] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  2.78%
+
+[2026-11-29 02:56:43.111] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  3.33%
+
+[2026-11-29 02:56:43.373] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  3.89%
+
+[2026-11-29 02:56:43.634] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  4.44%
+
+[2026-11-29 02:56:43.895] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  5.00%
+
+[2026-11-29 02:56:44.155] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  5.56%
+
+[2026-11-29 02:56:44.417] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  6.11%
+
+[2026-11-29 02:56:44.677] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  6.67%
+
+[2026-11-29 02:56:44.938] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  7.22%
+
+[2026-11-29 02:56:45.200] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  7.78%
+
+[2026-11-29 02:56:45.471] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  8.33%
+
+[2026-11-29 02:56:45.732] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  8.89%
+
+[2026-11-29 02:56:45.994] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  9.44%
+
+[2026-11-29 02:56:46.255] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  10.00%
+
+[2026-11-29 02:56:46.515] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  10.56%
+
+[2026-11-29 02:56:46.775] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  11.11%
+
+[2026-11-29 02:56:47.037] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  11.67%
+
+[2026-11-29 02:56:47.297] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  12.22%
+
+[2026-11-29 02:56:47.558] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  12.78%
+
+[2026-11-29 02:56:47.819] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  13.33%
+
+[2026-11-29 02:56:48.081] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  13.89%
+
+[2026-11-29 02:56:48.343] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  14.44%
+
+[2026-11-29 02:56:48.603] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  15.00%
+
+[2026-11-29 02:56:48.865] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  15.56%
+
+[2026-11-29 02:56:49.126] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  16.11%
+
+[2026-11-29 02:56:49.395] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  16.67%
+
+[2026-11-29 02:56:49.655] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  17.22%
+
+[2026-11-29 02:56:49.917] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  17.78%
+
+[2026-11-29 02:56:50.181] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  18.33%
+
+[2026-11-29 02:56:50.443] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  18.89%
+
+[2026-11-29 02:56:50.705] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  19.44%
+
+[2026-11-29 02:56:50.965] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  20.00%
+
+[2026-11-29 02:56:51.227] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  20.56%
+
+[2026-11-29 02:56:51.489] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  21.11%
+
+[2026-11-29 02:56:51.751] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  21.67%
+
+[2026-11-29 02:56:52.014] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  22.22%
+
+[2026-11-29 02:56:52.275] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  22.78%
+
+[2026-11-29 02:56:52.537] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  23.33%
+
+[2026-11-29 02:56:52.798] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  23.89%
+
+[2026-11-29 02:56:53.062] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  24.44%
+
+[2026-11-29 02:56:53.331] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  25.00%
+
+[2026-11-29 02:56:53.592] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  25.56%
+
+[2026-11-29 02:56:53.855] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  26.11%
+
+[2026-11-29 02:56:54.116] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  26.67%
+
+[2026-11-29 02:56:54.378] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  27.22%
+
+[2026-11-29 02:56:54.639] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  27.78%
+
+[2026-11-29 02:56:54.900] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  28.33%
+
+[2026-11-29 02:56:55.161] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  28.89%
+
+[2026-11-29 02:56:55.422] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  29.44%
+
+[2026-11-29 02:56:55.683] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  30.00%
+
+[2026-11-29 02:56:55.944] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  30.56%
+
+[2026-11-29 02:56:56.205] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  31.11%
+
+[2026-11-29 02:56:56.467] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  31.67%
+
+[2026-11-29 02:56:56.729] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  32.22%
+
+[2026-11-29 02:56:56.990] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  32.78%
+
+[2026-11-29 02:56:57.260] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  33.33%
+
+[2026-11-29 02:56:57.520] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  33.89%
+
+[2026-11-29 02:56:57.781] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  34.44%
+
+[2026-11-29 02:56:58.044] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  35.00%
+
+[2026-11-29 02:56:58.306] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  35.56%
+
+[2026-11-29 02:56:58.567] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  36.11%
+
+[2026-11-29 02:56:58.828] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  36.67%
+
+[2026-11-29 02:56:59.090] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  37.22%
+
+[2026-11-29 02:56:59.352] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  37.78%
+
+[2026-11-29 02:56:59.614] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  38.33%
+
+[2026-11-29 02:56:59.875] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  38.89%
+
+[2026-11-29 02:57:00.138] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  39.44%
+
+[2026-11-29 02:57:00.400] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  40.00%
+
+[2026-11-29 02:57:00.662] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  40.56%
+
+[2026-11-29 02:57:00.923] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  41.11%
+
+[2026-11-29 02:57:01.192] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  41.67%
+
+[2026-11-29 02:57:01.452] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  42.22%
+
+[2026-11-29 02:57:01.713] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  42.78%
+
+[2026-11-29 02:57:01.974] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  43.33%
+
+[2026-11-29 02:57:02.234] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  43.89%
+
+[2026-11-29 02:57:02.496] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  44.44%
+
+[2026-11-29 02:57:02.758] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  45.00%
+
+[2026-11-29 02:57:03.020] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  45.56%
+
+[2026-11-29 02:57:03.281] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  46.11%
+
+[2026-11-29 02:57:03.542] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  46.67%
+
+[2026-11-29 02:57:03.805] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  47.22%
+
+[2026-11-29 02:57:04.066] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  47.78%
+
+[2026-11-29 02:57:04.328] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  48.33%
+
+[2026-11-29 02:57:04.589] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  48.89%
+
+[2026-11-29 02:57:04.851] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  49.44%
+
+[2026-11-29 02:57:05.120] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  50.00%
+
+[2026-11-29 02:57:05.380] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  50.56%
+
+[2026-11-29 02:57:05.643] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  51.11%
+
+[2026-11-29 02:57:05.904] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  51.67%
+
+[2026-11-29 02:57:06.166] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  52.22%
+
+[2026-11-29 02:57:06.429] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  52.78%
+
+[2026-11-29 02:57:06.691] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  53.33%
+
+[2026-11-29 02:57:06.954] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  53.89%
+
+[2026-11-29 02:57:07.215] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  54.44%
+
+[2026-11-29 02:57:07.476] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  55.00%
+
+[2026-11-29 02:57:07.739] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  55.56%
+
+[2026-11-29 02:57:07.999] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  56.11%
+
+[2026-11-29 02:57:08.260] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  56.67%
+
+[2026-11-29 02:57:08.522] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  57.22%
+
+[2026-11-29 02:57:08.785] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  57.78%
+
+[2026-11-29 02:57:09.055] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  58.33%
+
+[2026-11-29 02:57:09.318] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  58.89%
+
+[2026-11-29 02:57:09.579] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  59.44%
+
+[2026-11-29 02:57:09.841] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  60.00%
+
+[2026-11-29 02:57:10.103] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  60.56%
+
+[2026-11-29 02:57:10.367] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  61.11%
+
+[2026-11-29 02:57:10.627] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  61.67%
+
+[2026-11-29 02:57:10.889] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  62.22%
+
+[2026-11-29 02:57:11.149] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  62.78%
+
+[2026-11-29 02:57:11.410] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  63.33%
+
+[2026-11-29 02:57:11.673] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  63.89%
+
+[2026-11-29 02:57:11.935] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  64.44%
+
+[2026-11-29 02:57:12.196] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  65.00%
+
+[2026-11-29 02:57:12.458] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  65.56%
+
+[2026-11-29 02:57:12.719] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  66.11%
+
+[2026-11-29 02:57:12.991] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  66.67%
+
+[2026-11-29 02:57:13.251] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  67.22%
+
+[2026-11-29 02:57:13.512] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  67.78%
+
+[2026-11-29 02:57:13.773] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  68.33%
+
+[2026-11-29 02:57:14.036] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  68.89%
+
+[2026-11-29 02:57:14.297] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  69.44%
+
+[2026-11-29 02:57:14.558] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  70.00%
+
+[2026-11-29 02:57:14.819] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  70.56%
+
+[2026-11-29 02:57:15.082] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  71.11%
+
+[2026-11-29 02:57:15.344] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  71.67%
+
+[2026-11-29 02:57:15.605] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  72.22%
+
+[2026-11-29 02:57:15.867] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  72.78%
+
+[2026-11-29 02:57:16.130] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  73.33%
+
+[2026-11-29 02:57:16.391] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  73.89%
+
+[2026-11-29 02:57:16.651] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  74.44%
+
+[2026-11-29 02:57:16.921] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  75.00%
+
+[2026-11-29 02:57:17.184] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  75.56%
+
+[2026-11-29 02:57:17.446] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  76.11%
+
+[2026-11-29 02:57:17.707] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  76.67%
+
+[2026-11-29 02:57:17.968] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  77.22%
+
+[2026-11-29 02:57:18.229] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  77.78%
+
+[2026-11-29 02:57:18.491] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  78.33%
+
+[2026-11-29 02:57:18.753] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  78.89%
+
+[2026-11-29 02:57:19.015] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  79.44%
+
+[2026-11-29 02:57:19.277] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  80.00%
+
+[2026-11-29 02:57:19.539] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  80.56%
+
+[2026-11-29 02:57:19.801] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  81.11%
+
+[2026-11-29 02:57:20.062] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  81.67%
+
+[2026-11-29 02:57:20.325] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  82.22%
+
+[2026-11-29 02:57:20.586] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  82.78%
+
+[2026-11-29 02:57:20.856] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  83.33%
+
+[2026-11-29 02:57:21.118] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  83.89%
+
+[2026-11-29 02:57:21.381] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  84.44%
+
+[2026-11-29 02:57:21.643] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  85.00%
+
+[2026-11-29 02:57:21.904] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  85.56%
+
+[2026-11-29 02:57:22.166] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  86.11%
+
+[2026-11-29 02:57:22.428] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  86.67%
+
+[2026-11-29 02:57:22.691] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  87.22%
+
+[2026-11-29 02:57:22.953] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  87.78%
+
+[2026-11-29 02:57:23.216] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  88.33%
+
+[2026-11-29 02:57:23.477] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  88.89%
+
+[2026-11-29 02:57:23.740] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  89.44%
+
+[2026-11-29 02:57:24.001] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  90.00%
+
+[2026-11-29 02:57:24.263] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  90.56%
+
+[2026-11-29 02:57:24.527] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  91.11%
+
+[2026-11-29 02:57:24.797] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  91.67%
+
+[2026-11-29 02:57:25.059] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  92.22%
+
+[2026-11-29 02:57:25.322] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  92.78%
+
+[2026-11-29 02:57:25.583] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  93.33%
+
+[2026-11-29 02:57:25.846] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  93.89%
+
+[2026-11-29 02:57:26.108] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  94.44%
+
+[2026-11-29 02:57:26.372] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  95.00%
+
+[2026-11-29 02:57:26.632] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  95.56%
+
+[2026-11-29 02:57:26.895] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  96.11%
+
+[2026-11-29 02:57:27.157] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  96.67%
+
+[2026-11-29 02:57:27.418] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  97.22%
+
+[2026-11-29 02:57:27.680] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  97.78%
+
+[2026-11-29 02:57:27.940] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  98.33%
+
+[2026-11-29 02:57:28.203] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  98.89%
+
+[2026-11-29 02:57:28.464] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  99.44%
+
+[2026-11-29 02:57:28.472] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  🏞️ Resizing image according to output scale
+
+[2026-11-29 02:57:28.977] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  🏞️ Scaled image from 3000x2400 to 15000x12000
+
+[2026-11-29 02:57:46.909] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  100.00%
+
+🙌 Upscayled Successfully!
+
+[2026-11-29 02:57:46.959] [info]  💯 Done upscaling
+[2026-11-29 02:57:46.960] [info]  🎒 BACKEND REPORTED:  💯 Done upscaling
+[2026-11-29 02:57:46.961] [info]  💯 DOUBLE_UPSCAYL_DONE:  /home/wehttamsnaps/Pictures/homework/aiCyberpunk-Images/md_awadua_abc57afb32691c9cd7133a2fa5b04bff94473207_upscayl_5x_upscayl-standard-4x.png
+[2026-11-29 02:59:17.451] [info]  🔄 Resetting image paths
+[2026-11-29 02:59:23.356] [info]  🖼️ Updating Image Path:  /home/wehttamsnaps/Pictures/homework/aiCyberpunk-Images/tYk3_yciSiaOW7CFieLtrw.webp
+[2026-11-29 02:59:23.357] [info]  📄 Selected File Path:  /home/wehttamsnaps/Pictures/homework/aiCyberpunk-Images/tYk3_yciSiaOW7CFieLtrw.webp
+[2026-11-29 02:59:23.357] [info]  🎒 BACKEND REPORTED:  🖼️ Updating Image Path:  /home/wehttamsnaps/Pictures/homework/aiCyberpunk-Images/tYk3_yciSiaOW7CFieLtrw.webp
+[2026-11-29 02:59:23.358] [info]  🖼 Selected Image Path:  /home/wehttamsnaps/Pictures/homework/aiCyberpunk-Images/tYk3_yciSiaOW7CFieLtrw.webp
+[2026-11-29 02:59:23.358] [info]  📁 Selected Image Directory:  /home/wehttamsnaps/Pictures/homework/aiCyberpunk-Images
+[2026-11-29 02:59:23.358] [info]  🖼 imagePath:  /home/wehttamsnaps/Pictures/homework/aiCyberpunk-Images/tYk3_yciSiaOW7CFieLtrw.webp
+[2026-11-29 02:59:23.358] [info]  🔤 Extension:  webp
+[2026-11-29 02:59:23.359] [info]  🎒 BACKEND REPORTED:  📄 Selected File Path:  /home/wehttamsnaps/Pictures/homework/aiCyberpunk-Images/tYk3_yciSiaOW7CFieLtrw.webp
+[2026-11-29 03:00:03.543] [info]  🔄 Resetting Upscaled Image Path
+[2026-11-29 03:00:03.543] [info]  📢 Upscayl Command:  [
+  '-i',
+  '/home/wehttamsnaps/Pictures/homework/aiCyberpunk-Images/tYk3_yciSiaOW7CFieLtrw.webp',
+  '-o',
+  '/home/wehttamsnaps/Pictures/homework/aiCyberpunk-Images/tYk3_yciSiaOW7CFieLtrw_upscayl_2x_upscayl-standard-4x.png',
+  '-s',
+  '2',
+  '-m',
+  '/nix/store/wmlql8b58nm9a172rr4ysk3d0nqva4ph-upscayl-2.15.0-extracted/resources/models',
+  '-n',
+  'upscayl-standard-4x',
+  '-f',
+  'png'
+]
+[2026-11-29 03:00:03.547] [info]  🛑 Updating Stopped:  false
+[2026-11-29 03:00:03.548] [info]  🏁 DOUBLE_UPSCAYL
+[2026-11-29 03:00:03.548] [info]  🎒 BACKEND REPORTED:  📢 Upscayl Command:  -i,/home/wehttamsnaps/Pictures/homework/aiCyberpunk-Images/tYk3_yciSiaOW7CFieLtrw.webp,-o,/home/wehttamsnaps/Pictures/homework/aiCyberpunk-Images/tYk3_yciSiaOW7CFieLtrw_upscayl_2x_upscayl-standard-4x.png,-s,2,-m,/nix/store/wmlql8b58nm9a172rr4ysk3d0nqva4ph-upscayl-2.15.0-extracted/resources/models,-n,upscayl-standard-4x,-f,png
+[2026-11-29 03:00:03.549] [info]  🎒 BACKEND REPORTED:  🛑 Updating Stopped:  false
+[2026-11-29 03:00:03.551] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  🚀 Starting Upscayl - Copyright © 2024
+
+[2026-11-29 03:00:03.551] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  ✨ Detected scale x4
+✨ Using the default scale x4
+
+[2026-11-29 03:00:03.580] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  [0 AMD Radeon RX 7600 (RADV NAVI33)]  queueC=1[4]  queueG=0[1]  queueT=0[1]
+[0 AMD Radeon RX 7600 (RADV NAVI33)]  bugsbn1=0  bugbilz=0  bugcopc=0  bugihfa=0
+[0 AMD Radeon RX 7600 (RADV NAVI33)]  fp16-p/s/a=1/1/1  int8-p/s/a=1/1/1
+[0 AMD Radeon RX 7600 (RADV NAVI33)]  subgroup=64  basic=1  vote=1  ballot=1  shuffle=1
+
+[2026-11-29 03:00:04.450] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  0.00%
+
+[2026-11-29 03:00:04.719] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  2.86%
+
+[2026-11-29 03:00:04.978] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  5.71%
+
+[2026-11-29 03:00:05.241] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  8.57%
+
+[2026-11-29 03:00:05.503] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  11.43%
+
+[2026-11-29 03:00:05.765] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  14.29%
+
+[2026-11-29 03:00:05.878] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  17.14%
+
+[2026-11-29 03:00:06.150] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  20.00%
+
+[2026-11-29 03:00:06.412] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  22.86%
+
+[2026-11-29 03:00:06.675] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  25.71%
+
+[2026-11-29 03:00:06.938] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  28.57%
+
+[2026-11-29 03:00:07.201] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  31.43%
+
+[2026-11-29 03:00:07.463] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  34.29%
+
+[2026-11-29 03:00:07.577] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  37.14%
+
+[2026-11-29 03:00:07.842] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  40.00%
+
+[2026-11-29 03:00:08.103] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  42.86%
+
+[2026-11-29 03:00:08.366] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  45.71%
+
+[2026-11-29 03:00:08.627] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  48.57%
+
+[2026-11-29 03:00:08.889] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  51.43%
+
+[2026-11-29 03:00:09.151] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  54.29%
+
+[2026-11-29 03:00:09.265] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  57.14%
+
+[2026-11-29 03:00:09.530] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  60.00%
+
+[2026-11-29 03:00:09.793] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  62.86%
+
+[2026-11-29 03:00:10.055] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  65.71%
+
+[2026-11-29 03:00:10.315] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  68.57%
+
+[2026-11-29 03:00:10.578] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  71.43%
+
+[2026-11-29 03:00:10.842] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  74.29%
+
+[2026-11-29 03:00:10.956] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  77.14%
+
+[2026-11-29 03:00:11.092] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  80.00%
+
+[2026-11-29 03:00:11.224] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  82.86%
+
+[2026-11-29 03:00:11.356] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  85.71%
+
+[2026-11-29 03:00:11.489] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  88.57%
+
+[2026-11-29 03:00:11.621] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  91.43%
+
+[2026-11-29 03:00:11.753] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  94.29%
+
+[2026-11-29 03:00:11.816] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  97.14%
+
+[2026-11-29 03:00:11.820] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  🏞️ Resizing image according to output scale
+
+[2026-11-29 03:00:11.858] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  🏞️ Scaled image from 1280x896 to 2560x1792
+
+[2026-11-29 03:00:12.405] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  100.00%
+
+🙌 Upscayled Successfully!
+
+[2026-11-29 03:00:12.442] [info]  📢 Upscayl Command:  [
+  '-i',
+  '/home/wehttamsnaps/Pictures/homework/aiCyberpunk-Images/tYk3_yciSiaOW7CFieLtrw_upscayl_2x_upscayl-standard-4x.png',
+  '-o',
+  '/home/wehttamsnaps/Pictures/homework/aiCyberpunk-Images/tYk3_yciSiaOW7CFieLtrw_upscayl_2x_upscayl-standard-4x.png',
+  '-s',
+  '2',
+  '-m',
+  '/nix/store/wmlql8b58nm9a172rr4ysk3d0nqva4ph-upscayl-2.15.0-extracted/resources/models',
+  '-n',
+  'upscayl-standard-4x',
+  '-f',
+  'png',
+  '-c',
+  '0'
+]
+[2026-11-29 03:00:12.445] [info]  🚀 Upscaling Second Pass
+[2026-11-29 03:00:12.445] [info]  🎒 BACKEND REPORTED:  📢 Upscayl Command:  -i,/home/wehttamsnaps/Pictures/homework/aiCyberpunk-Images/tYk3_yciSiaOW7CFieLtrw_upscayl_2x_upscayl-standard-4x.png,-o,/home/wehttamsnaps/Pictures/homework/aiCyberpunk-Images/tYk3_yciSiaOW7CFieLtrw_upscayl_2x_upscayl-standard-4x.png,-s,2,-m,/nix/store/wmlql8b58nm9a172rr4ysk3d0nqva4ph-upscayl-2.15.0-extracted/resources/models,-n,upscayl-standard-4x,-f,png,-c,0
+[2026-11-29 03:00:12.446] [info]  🎒 BACKEND REPORTED:  🚀 Upscaling Second Pass
+[2026-11-29 03:00:12.446] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  🚀 Starting Upscayl - Copyright © 2024
+
+[2026-11-29 03:00:12.447] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  ✨ Detected scale x4
+✨ Using the default scale x4
+
+[2026-11-29 03:00:12.470] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  [0 AMD Radeon RX 7600 (RADV NAVI33)]  queueC=1[4]  queueG=0[1]  queueT=0[1]
+[0 AMD Radeon RX 7600 (RADV NAVI33)]  bugsbn1=0  bugbilz=0  bugcopc=0  bugihfa=0
+[0 AMD Radeon RX 7600 (RADV NAVI33)]  fp16-p/s/a=1/1/1  int8-p/s/a=1/1/1
+[0 AMD Radeon RX 7600 (RADV NAVI33)]  subgroup=64  basic=1  vote=1  ballot=1  shuffle=1
+
+[2026-11-29 03:00:13.339] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  0.00%
+
+[2026-11-29 03:00:13.608] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  0.85%
+
+[2026-11-29 03:00:13.870] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  1.71%
+
+[2026-11-29 03:00:14.130] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  2.56%
+
+[2026-11-29 03:00:14.392] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  3.42%
+
+[2026-11-29 03:00:14.654] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  4.27%
+
+[2026-11-29 03:00:14.915] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  5.13%
+
+[2026-11-29 03:00:15.177] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  5.98%
+
+[2026-11-29 03:00:15.439] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  6.84%
+
+[2026-11-29 03:00:15.699] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  7.69%
+
+[2026-11-29 03:00:15.962] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  8.55%
+
+[2026-11-29 03:00:16.224] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  9.40%
+
+[2026-11-29 03:00:16.433] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  10.26%
+
+[2026-11-29 03:00:16.712] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  11.11%
+
+[2026-11-29 03:00:16.973] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  11.97%
+
+[2026-11-29 03:00:17.235] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  12.82%
+
+[2026-11-29 03:00:17.499] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  13.68%
+
+[2026-11-29 03:00:17.760] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  14.53%
+
+[2026-11-29 03:00:18.021] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  15.38%
+
+[2026-11-29 03:00:18.282] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  16.24%
+
+[2026-11-29 03:00:18.544] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  17.09%
+
+[2026-11-29 03:00:18.805] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  17.95%
+
+[2026-11-29 03:00:19.067] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  18.80%
+
+[2026-11-29 03:00:19.329] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  19.66%
+
+[2026-11-29 03:00:19.590] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  20.51%
+
+[2026-11-29 03:00:19.799] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  21.37%
+
+[2026-11-29 03:00:20.067] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  22.22%
+
+[2026-11-29 03:00:20.329] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  23.08%
+
+[2026-11-29 03:00:20.590] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  23.93%
+
+[2026-11-29 03:00:20.850] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  24.79%
+
+[2026-11-29 03:00:21.110] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  25.64%
+
+[2026-11-29 03:00:21.373] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  26.50%
+
+[2026-11-29 03:00:21.634] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  27.35%
+
+[2026-11-29 03:00:21.898] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  28.21%
+
+[2026-11-29 03:00:22.160] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  29.06%
+
+[2026-11-29 03:00:22.422] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  29.91%
+
+[2026-11-29 03:00:22.683] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  30.77%
+
+[2026-11-29 03:00:22.944] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  31.62%
+
+[2026-11-29 03:00:23.152] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  32.48%
+
+[2026-11-29 03:00:23.422] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  33.33%
+
+[2026-11-29 03:00:23.683] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  34.19%
+
+[2026-11-29 03:00:23.946] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  35.04%
+
+[2026-11-29 03:00:24.207] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  35.90%
+
+[2026-11-29 03:00:24.469] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  36.75%
+
+[2026-11-29 03:00:24.731] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  37.61%
+
+[2026-11-29 03:00:24.993] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  38.46%
+
+[2026-11-29 03:00:25.255] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  39.32%
+
+[2026-11-29 03:00:25.516] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  40.17%
+
+[2026-11-29 03:00:25.777] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  41.03%
+
+[2026-11-29 03:00:26.040] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  41.88%
+
+[2026-11-29 03:00:26.302] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  42.74%
+
+[2026-11-29 03:00:26.510] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  43.59%
+
+[2026-11-29 03:00:26.778] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  44.44%
+
+[2026-11-29 03:00:27.038] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  45.30%
+
+[2026-11-29 03:00:27.299] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  46.15%
+
+[2026-11-29 03:00:27.560] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  47.01%
+
+[2026-11-29 03:00:27.822] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  47.86%
+
+[2026-11-29 03:00:28.085] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  48.72%
+
+[2026-11-29 03:00:28.348] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  49.57%
+
+[2026-11-29 03:00:28.610] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  50.43%
+
+[2026-11-29 03:00:28.872] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  51.28%
+
+[2026-11-29 03:00:29.134] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  52.14%
+
+[2026-11-29 03:00:29.397] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  52.99%
+
+[2026-11-29 03:00:29.658] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  53.85%
+
+[2026-11-29 03:00:29.865] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  54.70%
+
+[2026-11-29 03:00:30.135] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  55.56%
+
+[2026-11-29 03:00:30.402] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  56.41%
+
+[2026-11-29 03:00:30.666] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  57.26%
+
+[2026-11-29 03:00:30.928] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  58.12%
+
+[2026-11-29 03:00:31.190] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  58.97%
+
+[2026-11-29 03:00:31.453] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  59.83%
+
+[2026-11-29 03:00:31.714] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  60.68%
+
+[2026-11-29 03:00:31.977] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  61.54%
+
+[2026-11-29 03:00:32.239] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  62.39%
+
+[2026-11-29 03:00:32.502] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  63.25%
+
+[2026-11-29 03:00:32.764] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  64.10%
+
+[2026-11-29 03:00:33.028] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  64.96%
+
+[2026-11-29 03:00:33.236] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  65.81%
+
+[2026-11-29 03:00:33.507] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  66.67%
+
+[2026-11-29 03:00:33.769] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  67.52%
+
+[2026-11-29 03:00:34.032] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  68.38%
+
+[2026-11-29 03:00:34.293] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  69.23%
+
+[2026-11-29 03:00:34.554] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  70.09%
+
+[2026-11-29 03:00:34.816] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  70.94%
+
+[2026-11-29 03:00:35.079] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  71.79%
+
+[2026-11-29 03:00:35.341] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  72.65%
+
+[2026-11-29 03:00:35.603] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  73.50%
+
+[2026-11-29 03:00:35.865] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  74.36%
+
+[2026-11-29 03:00:36.129] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  75.21%
+
+[2026-11-29 03:00:36.393] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  76.07%
+
+[2026-11-29 03:00:36.601] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  76.92%
+
+[2026-11-29 03:00:36.870] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  77.78%
+
+[2026-11-29 03:00:37.134] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  78.63%
+
+[2026-11-29 03:00:37.396] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  79.49%
+
+[2026-11-29 03:00:37.659] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  80.34%
+
+[2026-11-29 03:00:37.923] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  81.20%
+
+[2026-11-29 03:00:38.187] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  82.05%
+
+[2026-11-29 03:00:38.449] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  82.91%
+
+[2026-11-29 03:00:38.710] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  83.76%
+
+[2026-11-29 03:00:38.972] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  84.62%
+
+[2026-11-29 03:00:39.233] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  85.47%
+
+[2026-11-29 03:00:39.496] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  86.32%
+
+[2026-11-29 03:00:39.758] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  87.18%
+
+[2026-11-29 03:00:39.966] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  88.03%
+
+[2026-11-29 03:00:40.224] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  88.89%
+
+[2026-11-29 03:00:40.473] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  89.74%
+
+[2026-11-29 03:00:40.721] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  90.60%
+
+[2026-11-29 03:00:40.970] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  91.45%
+
+[2026-11-29 03:00:41.218] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  92.31%
+
+[2026-11-29 03:00:41.470] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  93.16%
+
+[2026-11-29 03:00:41.720] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  94.02%
+
+[2026-11-29 03:00:41.970] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  94.87%
+
+[2026-11-29 03:00:42.220] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  95.73%
+
+[2026-11-29 03:00:42.471] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  96.58%
+
+[2026-11-29 03:00:42.722] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  97.44%
+
+[2026-11-29 03:00:42.972] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  98.29%
+
+[2026-11-29 03:00:43.173] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  99.15%
+
+[2026-11-29 03:00:43.180] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  🏞️ Resizing image according to output scale
+
+[2026-11-29 03:00:43.324] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  🏞️ Scaled image from 2560x1792 to 5120x3584
+
+[2026-11-29 03:00:45.313] [info]  🚧 DOUBLE_UPSCAYL_PROGRESS:  100.00%
+
+🙌 Upscayled Successfully!
+
+[2026-11-29 03:00:45.329] [info]  💯 Done upscaling
+[2026-11-29 03:00:45.330] [info]  🎒 BACKEND REPORTED:  💯 Done upscaling
+[2026-11-29 03:00:45.330] [info]  💯 DOUBLE_UPSCAYL_DONE:  /home/wehttamsnaps/Pictures/homework/aiCyberpunk-Images/tYk3_yciSiaOW7CFieLtrw_upscayl_2x_upscayl-standard-4x.png
