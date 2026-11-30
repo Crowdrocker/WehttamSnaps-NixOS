@@ -1,0 +1,22 @@
+[SNAPS-OS Tips]: Did you know? You can use 'nrs' or 'update' to rebuild and switch your NixOS flake configuration
+[SNAPS-OS Tips]: Did you know? You can use 'nru' to update all inputs in /etc/nixos/flake.lock and rebuild
+[SNAPS-OS Tips]: Did you know? You can use 'clean' or 'nix-collect-garbage -d' to remove old NixOS generations and free disk space
+[SNAPS-OS Tips]: Did you know? You can use 'nix search nixpkgs <keyword>' to search over 100,000 packages in nixpkgs
+[SNAPS-OS Tips]: Did you know? You can use 'nix-shell -p <package>' to test any program temporarily without installing it
+[SNAPS-OS Tips]: Did you know? You can use 'nixos-rebuild list-generations' to view all bootable system generations
+[SNAPS-OS Tips]: Did you know? You can use 'nix flake show /etc/nixos' to inspect all outputs and inputs of your flake
+[SNAPS-OS Tips]: Did you know? You can use 'set-game' and 'set-chill' to switch PipeWire virtual audio routing profiles
+[SNAPS-OS Tips]: Did you know? You can use 'audio-reset' to restart PipeWire and WirePlumber cleanly via systemd
+[SNAPS-OS Tips]: Did you know? You can use 'jarvis status' or 'sound-system list' to inspect and test your J.A.R.V.I.S. / iDroid audio cues
+[SNAPS-OS Tips]: Did you know? You can use SUPER+K or SUPER+/ to open the iNiR keybinds cheatsheet
+[SNAPS-OS Tips]: Did you know? You can use SUPER+V to toggle the iNiR clipboard history manager
+[SNAPS-OS Tips]: Did you know? You can use SUPER+0 to show a random SNAPS-OS tip notification
+[SNAPS-OS Tips]: Did you know? You can use 'tipme' in the terminal for a random tip or 'alltips' to browse all tips with fzf
+[SNAPS-OS Tips]: Did you know? You can use 'y' to launch Yazi and automatically cd to your selected directory on exit
+[SNAPS-OS Tips]: Did you know? You can use 'cd <partial-name>' with zoxide to jump straight to any previously visited folder
+[SNAPS-OS Tips]: Did you know? You can use 'find' to fuzzy-search files with a live bat syntax-highlighted preview
+[SNAPS-OS Tips]: Did you know? You can use Alt+Arrow keys in Ghostty to split panes and Ctrl+Shift+P for the command palette
+
+
+
+
