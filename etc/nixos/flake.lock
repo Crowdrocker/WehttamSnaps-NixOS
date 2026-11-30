@@ -74,7 +74,8 @@
         "inir": "inir",
         "luciole": "luciole",
         "nixpkgs": "nixpkgs",
-        "umbriel": "umbriel"
+        "umbriel": "umbriel",
+        "ws-control-center": "ws-control-center"
       }
     },
     "umbriel": {
@@ -94,6 +95,22 @@
         "owner": "noctalia-dev",
         "ref": "cachix",
         "repo": "umbriel",
+        "type": "github"
+      }
+    },
+    "ws-control-center": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1795756883,
+        "narHash": "sha256-iBMjEli5EObim0fN9BXAwfonrg6L/XSnBala7Mov3j8=",
+        "owner": "Crowdrocker",
+        "repo": "WS-Control-Center",
+        "rev": "dce21b6dfe6e6d9f5be8bb97a795686e0fc0747d",
+        "type": "github"
+      },
+      "original": {
+        "owner": "Crowdrocker",
+        "repo": "WS-Control-Center",
         "type": "github"
       }
     },
