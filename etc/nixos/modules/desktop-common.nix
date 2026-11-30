@@ -53,7 +53,9 @@
     openrgb
     goverlay
     upscayl
-
+    noctalia
+    noctalia-greeter
+    greetd
     # Luciole Preview, Thumbnail & Archive Helpers
     ffmpegthumbnailer
     poppler-utils
