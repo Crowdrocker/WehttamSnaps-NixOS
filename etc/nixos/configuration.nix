@@ -14,8 +14,6 @@
     ./modules/gaming.nix
     ./modules/inir.nix
     ./modules/sound-system.nix
-    ./hardware-configuration.nix
-    ./modules/ollama.nix
   ];
 
   # Latest Kernel & Early AMD GPU Load
