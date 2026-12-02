@@ -1,0 +1,2 @@
+#!/bin/sh
+exec '/home/wehttamsnaps/.local/bin/inir' run --session

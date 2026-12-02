@@ -1,0 +1,56 @@
+    OpenRGB v1.1
+    Commit:  from 
+    Launched: 20261127_201631
+====================================================================================================
+
+[12        ][Info   ][NetworkServer] Network connection thread started on port 6742
+[14        ][Info   ][DetectionManager] Saving detector settings
+[14        ][Info   ]------------------------------------------------------
+[14        ][Info   ]|               Start device detection               |
+[14        ][Info   ]------------------------------------------------------
+[19        ][Info   ]------------------------------------------------------
+[19        ][Info   ]|             Detecting I2C interfaces               |
+[19        ][Info   ]------------------------------------------------------
+[19        ][Info   ][DetectionManager] Registering I2C interface: AMDGPU DM i2c hw bus 2 (/dev/i2c-3) Device 1002:7480 Subsystem: 1EAE:7601
+[19        ][Info   ][DetectionManager] Registering I2C interface: AMDGPU DM aux hw bus 1 (/dev/i2c-10) Device 1002:13C0 Subsystem: 1043:8877
+[19        ][Info   ][DetectionManager] Registering I2C interface: AMDGPU DM i2c hw bus 0 (/dev/i2c-1) Device 1002:7480 Subsystem: 1EAE:7601
+[19        ][Info   ][DetectionManager] Registering I2C interface: AMDGPU DM i2c hw bus 0 (/dev/i2c-8) Device 1002:13C0 Subsystem: 1043:8877
+[19        ][Info   ][DetectionManager] Registering I2C interface: AMDGPU DM aux hw bus 1 (/dev/i2c-6) Device 1002:7480 Subsystem: 1EAE:7601
+[19        ][Info   ][DetectionManager] Registering I2C interface: SMBus PIIX4 adapter port 1 at 0b20 (/dev/i2c-13) Device 1022:790B Subsystem: 1043:8877
+[19        ][Info   ][DetectionManager] Registering I2C interface: AMDGPU DM i2c hw bus 3 (/dev/i2c-4) Device 1002:7480 Subsystem: 1EAE:7601
+[19        ][Info   ][DetectionManager] Registering I2C interface: SMBus PIIX4 adapter port 0 at 0b00 (/dev/i2c-11) Device 1022:790B Subsystem: 1043:8877
+[19        ][Info   ][DetectionManager] Registering I2C interface: AMDGPU DM i2c hw bus 1 (/dev/i2c-2) Device 1002:7480 Subsystem: 1EAE:7601
+[19        ][Info   ][DetectionManager] Registering I2C interface: AMDGPU DM i2c hw bus 1 (/dev/i2c-9) Device 1002:13C0 Subsystem: 1043:8877
+[19        ][Info   ][DetectionManager] Registering I2C interface: AMDGPU DM aux hw bus 3 (/dev/i2c-7) Device 1002:7480 Subsystem: 1EAE:7601
+[19        ][Info   ][DetectionManager] Registering I2C interface: AMDGPU DM aux hw bus 0 (/dev/i2c-5) Device 1002:7480 Subsystem: 1EAE:7601
+[19        ][Info   ][DetectionManager] Registering I2C interface: SMBus PIIX4 adapter port 2 at 0b00 (/dev/i2c-12) Device 1022:790B Subsystem: 1043:8877
+[19        ][Info   ]------------------------------------------------------
+[19        ][Info   ]|               Detecting I2C devices                |
+[19        ][Info   ]------------------------------------------------------
+[584       ][Info   ][DetectionManager] Registering RGB controller Corsair Vengeance RGB RS DDR5
+[584       ][Info   ][DetectionManager] Registering RGB controller Corsair Vengeance RGB RS DDR5
+[744       ][Info   ]------------------------------------------------------
+[744       ][Info   ]|            Detecting I2C DRAM modules              |
+[744       ][Info   ]------------------------------------------------------
+[1492      ][Info   ][DetectionManager] Detected occupied slot 2, bus 7, type DDR5
+[2184      ][Info   ][DetectionManager] Detected occupied slot 4, bus 7, type DDR5
+[2267      ][Info   ]------------------------------------------------------
+[2267      ][Info   ]|               Detecting I2C PCI devices            |
+[2267      ][Info   ]------------------------------------------------------
+[2268      ][Info   ]------------------------------------------------------
+[2268      ][Info   ]|               Detecting HID devices                |
+[2268      ][Info   ]------------------------------------------------------
+[2270      ][Info   ]------------------------------------------------------
+[2270      ][Info   ]|            Detecting libusb HID devices            |
+[2270      ][Info   ]------------------------------------------------------
+[2277      ][Info   ]------------------------------------------------------
+[2277      ][Info   ]|              Detecting other devices               |
+[2277      ][Info   ]------------------------------------------------------
+[2291      ][Info   ]------------------------------------------------------
+[2291      ][Info   ]|                Detection completed                 |
+[2291      ][Info   ]------------------------------------------------------
+[2291      ][Dialog ]<h2>Warning:</h2><p>The OpenRGB udev rules are not installed.</p><p>Most devices will not be available unless running OpenRGB as as a system service or as root.</p><p>If using AppImage, Flatpak, or self-compiled versions of OpenRGB you must install the udev rules manually</p><p>See <a href='https://openrgb.org/udev'>https://openrgb.org/udev</a> to install the udev rules manually</p>
+[2298      ][Warning][ProfileManager] Profile not found or empty, nothing to load: default
+[1058406   ][Info   ][NetworkServer] Connection thread closed
+[1058407   ][Info   ][ResourceManager] Service shutting down
+[1058407   ][Info   ][DetectionManager] Cleaning up detected devices

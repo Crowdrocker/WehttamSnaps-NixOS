@@ -1,0 +1,19 @@
+1795807363677	Sync.LogManager	DEBUG	Flushing file log
+1795807363677	Sync.LogManager	DEBUG	Log cleanup threshold time: 1794943363677
+1795807363677	Sync.LogManager	DEBUG	Done deleting files.
+1795807365931	Sync.SyncScheduler	DEBUG	Network link status changed to "changed". Offline?: false
+1795807366998	Sync.SyncScheduler	DEBUG	Network link status changed to "up". Offline?: false
+1795807366998	Sync.SyncScheduler	DEBUG	Network link looks up. Syncing.
+1795807366999	Sync.SyncScheduler	DEBUG	Network link status changed to "changed". Offline?: false
+1795807367000	Sync.Service	DEBUG	User-Agent: Firefox/160.0.1 (Linux x86_64) FxSync/1.162.0.20261116130455.desktop
+1795807367000	Sync.Service	INFO	Starting sync at 2026-11-27 13:22:47 in browser session x-ZbNq4TswqQ
+1795807367000	Sync.SyncScheduler	DEBUG	Clearing sync triggers and the global score.
+1795807367001	Sync.Status	INFO	Resetting Status.
+1795807367001	Sync.Status	DEBUG	Status.service: error.sync.failed => success.status_ok
+1795807367001	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1795807367003	Sync.Resource	WARN	GET request to https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/205016359/info/collections failed: [Exception... "The lookup of the hostname failed"  nsresult: "0x804b001e (NS_ERROR_UNKNOWN_HOST)"  location: "<unknown>"  data: no] No traceback available
+1795807367003	Sync.Status	DEBUG	Status.sync: success.sync => error.login.reason.network
+1795807367003	Sync.Status	DEBUG	Status.service: success.status_ok => error.sync.failed
+1795807367003	Sync.ErrorHandler	ERROR	Sync encountered an error: [Exception... "The lookup of the hostname failed"  nsresult: "0x804b001e (NS_ERROR_UNKNOWN_HOST)"  location: "<unknown>"  data: no] No traceback available
+1795807367003	Sync.SyncScheduler	DEBUG	Next sync in 3600000 ms. (why=reschedule)
+1795807367003	Sync.Service	DEBUG	Exception calling anonymous function: [Exception... "The lookup of the hostname failed"  nsresult: "0x804b001e (NS_ERROR_UNKNOWN_HOST)"  location: "<unknown>"  data: no] No traceback available

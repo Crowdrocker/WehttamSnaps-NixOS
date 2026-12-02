@@ -1,0 +1,281 @@
+1796170889714	Sync.SyncScheduler	DEBUG	Next sync in 600000 ms. (why=schedule)
+1796171181231	Sync.Service	DEBUG	User-Agent: Firefox/160.0.1 (Linux x86_64) FxSync/1.162.0.20261116130455.desktop
+1796171181231	Sync.Service	INFO	Starting sync at 2026-12-01 18:26:21 in browser session BmeIujWypWgN
+1796171181231	Sync.SyncScheduler	DEBUG	Clearing sync triggers and the global score.
+1796171181232	Sync.Status	INFO	Resetting Status.
+1796171181232	Sync.Status	DEBUG	Status.service: success.status_ok => success.status_ok
+1796171181232	FirefoxAccounts	DEBUG	FxAccountsProfileClient: Requested profile
+1796171181232	FirefoxAccounts	DEBUG	getOAuthToken enter for scope 'profile'
+1796171181233	FirefoxAccounts	TRACE	getCachedToken returning cached token
+1796171181233	FirefoxAccounts	DEBUG	getOAuthToken returning a cached token with scope 'profile'
+1796171181233	Services.Common.RESTRequest	DEBUG	GET request to https://profile.accounts.firefox.com/v1/profile
+1796171181427	Services.Common.RESTRequest	DEBUG	GET https://profile.accounts.firefox.com/v1/profile 304
+1796171181464	Sync.Resource	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/205016359/info/collections
+1796171181464	Sync.Service	DEBUG	Fetching server configuration: https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/205016359/info/configuration
+1796171181464	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1796171181577	Sync.Resource	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/205016359/info/configuration
+1796171181577	Sync.Service	DEBUG	Fetching global metadata record
+1796171181577	Sync.Service	DEBUG	Weave Version: 1.162.0 Local Storage: 5 Remote Storage: 5
+1796171181577	Sync.Service	DEBUG	Fetching and verifying -- or generating -- symmetric keys.
+1796171181577	Sync.Service	INFO	Testing info/collections: {"clients":1796165647.82,"extension-storage":1796030682.38,"addons":1795797504.58,"forms":1796089028.31,"prefs":1795798399.31,"tabs":1796170889.45,"passwords":1796084055.88,"addresses":1789695322.26,"creditcards":1790974119.48,"meta":1681737519.52,"bookmarks":1796069191.72,"history":1796169086.95,"crypto":1681737514.9}
+1796171181577	Sync.CollectionKeyManager	INFO	Testing for updateNeeded. Last modified: 1681737514.9
+1796171181577	Sync.Synchronizer	DEBUG	Refreshing client list.
+1796171181578	Sync.Engine.Clients	DEBUG	Resetting clients last sync time
+1796171181578	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1796171181752	Sync.Collection	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/205016359/storage/clients?full=1&limit=1000
+1796171181757	Sync.Engine.Clients	INFO	Records: 0 applied, 0 successfully, 0 failed to apply, 0 newly failed to apply, 86 reconciled.
+1796171181757	Sync.Engine.Clients	DEBUG	Refreshing the known stale clients list
+1796171181757	FirefoxAccounts	TRACE	Getting command keys: https://identity.mozilla.com/cmd/open-uri
+1796171181757	FirefoxAccounts	TRACE	Getting command keys: https://identity.mozilla.com/cmd/close-uri/v1
+1796171181757	Sync.Engine.Clients	INFO	Hiding stale client WiGQKrRyEZdo - in known stale clients list
+1796171181757	Sync.Engine.Clients	INFO	Hiding stale client e4Y2q9L6ZTcX - in known stale clients list
+1796171181757	Sync.Engine.Clients	INFO	Hiding stale client e4Y2q9L6ZTcX with age 903012.1400001049
+1796171181757	Sync.Engine.Clients	INFO	Hiding stale client GIUY8D8SbGgu - in known stale clients list
+1796171181757	Sync.Engine.Clients	INFO	Hiding stale client GIUY8D8SbGgu with age 932044.4200000763
+1796171181757	Sync.Engine.Clients	INFO	Hiding stale client _ZAAjucQuxcQ with age 944342.5800001621
+1796171181757	Sync.Engine.Clients	INFO	Hiding stale client uT_oYBhyV12A - in known stale clients list
+1796171181757	Sync.Engine.Clients	INFO	Hiding stale client uT_oYBhyV12A with age 969735.1900000572
+1796171181757	Sync.Engine.Clients	INFO	Hiding stale client oDVyz1_Qjjlp with age 1040647.1900000572
+1796171181757	Sync.Engine.Clients	INFO	Hiding stale client YCa3eZEx4Ru3 with age 1130943.5
+1796171181757	Sync.Engine.Clients	INFO	Hiding stale client aboSmT1KuU-y with age 1415062.4200000763
+1796171181757	Sync.Engine.Clients	INFO	Hiding stale client YoNhrXP_NbA2 with age 1479036.5
+1796171181757	Sync.Engine.Clients	INFO	Hiding stale client q2AvPSZCoClQ with age 1490824.980000019
+1796171181757	Sync.Engine.Clients	INFO	Hiding stale client qfoWhza5z2hU with age 1492327.9200000763
+1796171181757	Sync.Engine.Clients	INFO	Hiding stale client Gm4vMlRbay8t with age 1498368.4600000381
+1796171181757	Sync.Engine.Clients	INFO	Hiding stale client FKcidWQbS_Ca - in known stale clients list
+1796171181757	Sync.Engine.Clients	INFO	Hiding stale client Ce_vsOwN7eu9 - in known stale clients list
+1796171181757	Sync.Engine.Clients	INFO	Hiding stale client hjeTihdjYeTh - in known stale clients list
+1796171181757	Sync.Engine.Clients	INFO	Hiding stale client 05h8ZC0eWCFS - in known stale clients list
+1796171181757	Sync.Engine.Clients	INFO	Hiding stale client 05h8ZC0eWCFS with age 2593119.2599999905
+1796171181757	Sync.Engine.Clients	INFO	Hiding stale client 1JHY25z5V_JN - in known stale clients list
+1796171181757	Sync.Engine.Clients	INFO	Hiding stale client 33F80uvsHM_p - in known stale clients list
+1796171181757	Sync.Engine.Clients	INFO	Hiding stale client 33F80uvsHM_p with age 2593119.2599999905
+1796171181757	Sync.Engine.Clients	INFO	Hiding stale client 3X6iq6n0wHhG - in known stale clients list
+1796171181757	Sync.Engine.Clients	INFO	Hiding stale client 3X6iq6n0wHhG with age 2593119.2599999905
+1796171181757	Sync.Engine.Clients	INFO	Hiding stale client 3kxpAAVD1miD - in known stale clients list
+1796171181757	Sync.Engine.Clients	INFO	Hiding stale client 3kxpAAVD1miD with age 2593119.2599999905
+1796171181757	Sync.Engine.Clients	INFO	Hiding stale client 3q8bXZJAb7W- - in known stale clients list
+1796171181757	Sync.Engine.Clients	INFO	Hiding stale client 3q8bXZJAb7W- with age 2593119.2599999905
+1796171181757	Sync.Engine.Clients	INFO	Hiding stale client 4DdY5u6obTgK - in known stale clients list
+1796171181757	Sync.Engine.Clients	INFO	Hiding stale client 4DdY5u6obTgK with age 2593119.2599999905
+1796171181757	Sync.Engine.Clients	INFO	Hiding stale client 4n2gIpZnE8Uy - in known stale clients list
+1796171181757	Sync.Engine.Clients	INFO	Hiding stale client 5leJVLo5ErV7 - in known stale clients list
+1796171181757	Sync.Engine.Clients	INFO	Hiding stale client 5leJVLo5ErV7 with age 2593119.2599999905
+1796171181757	Sync.Engine.Clients	INFO	Hiding stale client 8NgysrMizPUY - in known stale clients list
+1796171181757	Sync.Engine.Clients	INFO	Hiding stale client 8NgysrMizPUY with age 2593119.2599999905
+1796171181757	Sync.Engine.Clients	INFO	Hiding stale client 9wqn414GIw5p - in known stale clients list
+1796171181757	Sync.Engine.Clients	INFO	Hiding stale client 9wqn414GIw5p with age 2593119.2599999905
+1796171181757	Sync.Engine.Clients	INFO	Hiding stale client Bgt-ht_xacXO - in known stale clients list
+1796171181757	Sync.Engine.Clients	INFO	Hiding stale client Bgt-ht_xacXO with age 2593119.2599999905
+1796171181757	Sync.Engine.Clients	INFO	Hiding stale client DXAtlTua-SCL - in known stale clients list
+1796171181757	Sync.Engine.Clients	INFO	Hiding stale client DZkA4qn1IUt5 - in known stale clients list
+1796171181757	Sync.Engine.Clients	INFO	Hiding stale client DZkA4qn1IUt5 with age 2593119.2599999905
+1796171181757	Sync.Engine.Clients	INFO	Hiding stale client EDl-ojVOhqhb - in known stale clients list
+1796171181757	Sync.Engine.Clients	INFO	Hiding stale client EDl-ojVOhqhb with age 2593119.2599999905
+1796171181757	Sync.Engine.Clients	INFO	Hiding stale client EGFTBqvXoc2i - in known stale clients list
+1796171181757	Sync.Engine.Clients	INFO	Hiding stale client EGFTBqvXoc2i with age 2593119.2599999905
+1796171181757	Sync.Engine.Clients	INFO	Hiding stale client EKAzlt78xTWS - in known stale clients list
+1796171181757	Sync.Engine.Clients	INFO	Hiding stale client EKAzlt78xTWS with age 2593119.2599999905
+1796171181757	Sync.Engine.Clients	INFO	Hiding stale client FIA6Y9Mzafja - in known stale clients list
+1796171181757	Sync.Engine.Clients	INFO	Hiding stale client FIA6Y9Mzafja with age 2593119.2599999905
+1796171181757	Sync.Engine.Clients	INFO	Hiding stale client GcUz25fn0ylv - in known stale clients list
+1796171181757	Sync.Engine.Clients	INFO	Hiding stale client HAE98wD3zroQ - in known stale clients list
+1796171181757	Sync.Engine.Clients	INFO	Hiding stale client HAE98wD3zroQ with age 2593119.2599999905
+1796171181757	Sync.Engine.Clients	INFO	Hiding stale client HgWgS1x0C2gk - in known stale clients list
+1796171181757	Sync.Engine.Clients	INFO	Hiding stale client HgWgS1x0C2gk with age 2593119.2599999905
+1796171181757	Sync.Engine.Clients	INFO	Hiding stale client IUM24nuf2zNh - in known stale clients list
+1796171181757	Sync.Engine.Clients	INFO	Hiding stale client IUM24nuf2zNh with age 2593119.2599999905
+1796171181757	Sync.Engine.Clients	INFO	Hiding stale client KwntREKZO95Y - in known stale clients list
+1796171181757	Sync.Engine.Clients	INFO	Hiding stale client KwntREKZO95Y with age 2593119.2599999905
+1796171181757	Sync.Engine.Clients	INFO	Hiding stale client M8KOrLatYg0p - in known stale clients list
+1796171181757	Sync.Engine.Clients	INFO	Hiding stale client M8KOrLatYg0p with age 2593119.2599999905
+1796171181757	Sync.Engine.Clients	INFO	Hiding stale client MHn4UaFKMFej - in known stale clients list
+1796171181757	Sync.Engine.Clients	INFO	Hiding stale client MHn4UaFKMFej with age 2593119.2599999905
+1796171181757	Sync.Engine.Clients	INFO	Hiding stale client MtxMIX-pdTmi - in known stale clients list
+1796171181757	Sync.Engine.Clients	INFO	Hiding stale client MtxMIX-pdTmi with age 2593119.2599999905
+1796171181757	Sync.Engine.Clients	INFO	Hiding stale client PH4zNsQra-cS - in known stale clients list
+1796171181757	Sync.Engine.Clients	INFO	Hiding stale client PH4zNsQra-cS with age 2593119.2599999905
+1796171181757	Sync.Engine.Clients	INFO	Hiding stale client Pki4F5kVOiuz - in known stale clients list
+1796171181757	Sync.Engine.Clients	INFO	Hiding stale client Pki4F5kVOiuz with age 2593119.2599999905
+1796171181757	Sync.Engine.Clients	INFO	Hiding stale client QNPUzj4j9I_N - in known stale clients list
+1796171181757	Sync.Engine.Clients	INFO	Hiding stale client QNPUzj4j9I_N with age 2593119.2599999905
+1796171181757	Sync.Engine.Clients	INFO	Hiding stale client RLX4Wp9CkCsA - in known stale clients list
+1796171181757	Sync.Engine.Clients	INFO	Hiding stale client RLX4Wp9CkCsA with age 2593119.2599999905
+1796171181757	Sync.Engine.Clients	INFO	Hiding stale client VJZ8GGnfy3tO - in known stale clients list
+1796171181757	Sync.Engine.Clients	INFO	Hiding stale client VJZ8GGnfy3tO with age 2593119.2599999905
+1796171181757	Sync.Engine.Clients	INFO	Hiding stale client VnTgx1ALA_Ld - in known stale clients list
+1796171181757	Sync.Engine.Clients	INFO	Hiding stale client VnTgx1ALA_Ld with age 2593119.2599999905
+1796171181757	Sync.Engine.Clients	INFO	Hiding stale client XKMkwUOK88ZK - in known stale clients list
+1796171181757	Sync.Engine.Clients	INFO	Hiding stale client XYlP56kxOtTW - in known stale clients list
+1796171181757	Sync.Engine.Clients	INFO	Hiding stale client XYlP56kxOtTW with age 2593119.2599999905
+1796171181757	Sync.Engine.Clients	INFO	Hiding stale client ZSahVU8YT2u3 - in known stale clients list
+1796171181757	Sync.Engine.Clients	INFO	Hiding stale client ZSahVU8YT2u3 with age 2593119.2599999905
+1796171181757	Sync.Engine.Clients	INFO	Hiding stale client ZzJhtHpxImWj - in known stale clients list
+1796171181757	Sync.Engine.Clients	INFO	Hiding stale client ZzJhtHpxImWj with age 2593119.2599999905
+1796171181757	Sync.Engine.Clients	INFO	Hiding stale client _FugQ9vpmEGN - in known stale clients list
+1796171181757	Sync.Engine.Clients	INFO	Hiding stale client _FugQ9vpmEGN with age 2593119.2599999905
+1796171181757	Sync.Engine.Clients	INFO	Hiding stale client bQFRRWB-quQP - in known stale clients list
+1796171181757	Sync.Engine.Clients	INFO	Hiding stale client bhK-FVAopF0v - in known stale clients list
+1796171181757	Sync.Engine.Clients	INFO	Hiding stale client bhK-FVAopF0v with age 2593119.2599999905
+1796171181757	Sync.Engine.Clients	INFO	Hiding stale client boEtPeMGJgHy - in known stale clients list
+1796171181757	Sync.Engine.Clients	INFO	Hiding stale client boEtPeMGJgHy with age 2593119.2599999905
+1796171181757	Sync.Engine.Clients	INFO	Hiding stale client cG-c1Y8g7LCV - in known stale clients list
+1796171181757	Sync.Engine.Clients	INFO	Hiding stale client cG-c1Y8g7LCV with age 2593119.2599999905
+1796171181757	Sync.Engine.Clients	INFO	Hiding stale client cMCUree-zk9- - in known stale clients list
+1796171181757	Sync.Engine.Clients	INFO	Hiding stale client cMCUree-zk9- with age 2593119.2599999905
+1796171181757	Sync.Engine.Clients	INFO	Hiding stale client cXSwfGcubvzT - in known stale clients list
+1796171181757	Sync.Engine.Clients	INFO	Hiding stale client cXSwfGcubvzT with age 2593119.2599999905
+1796171181757	Sync.Engine.Clients	INFO	Hiding stale client dcuE3xrXpqKP - in known stale clients list
+1796171181757	Sync.Engine.Clients	INFO	Hiding stale client dcuE3xrXpqKP with age 2593119.2599999905
+1796171181757	Sync.Engine.Clients	INFO	Hiding stale client e79OI9OaO6gr - in known stale clients list
+1796171181757	Sync.Engine.Clients	INFO	Hiding stale client fgGziCeTnIX- - in known stale clients list
+1796171181757	Sync.Engine.Clients	INFO	Hiding stale client fgGziCeTnIX- with age 2593119.2599999905
+1796171181757	Sync.Engine.Clients	INFO	Hiding stale client foxhn5KDYu04 - in known stale clients list
+1796171181757	Sync.Engine.Clients	INFO	Hiding stale client foxhn5KDYu04 with age 2593119.2599999905
+1796171181757	Sync.Engine.Clients	INFO	Hiding stale client gu3IvfeYGn-P - in known stale clients list
+1796171181757	Sync.Engine.Clients	INFO	Hiding stale client gu3IvfeYGn-P with age 2593119.2599999905
+1796171181757	Sync.Engine.Clients	INFO	Hiding stale client hVWNLw-U7Gbs - in known stale clients list
+1796171181757	Sync.Engine.Clients	INFO	Hiding stale client hVWNLw-U7Gbs with age 2593119.2599999905
+1796171181757	Sync.Engine.Clients	INFO	Hiding stale client iq2xE__C6M0D - in known stale clients list
+1796171181757	Sync.Engine.Clients	INFO	Hiding stale client iq2xE__C6M0D with age 2593119.2599999905
+1796171181757	Sync.Engine.Clients	INFO	Hiding stale client j8eYV_usfUxD - in known stale clients list
+1796171181757	Sync.Engine.Clients	INFO	Hiding stale client j8eYV_usfUxD with age 2593119.2599999905
+1796171181757	Sync.Engine.Clients	INFO	Hiding stale client jCqKmHWdpf1x - in known stale clients list
+1796171181757	Sync.Engine.Clients	INFO	Hiding stale client jCqKmHWdpf1x with age 2593119.2599999905
+1796171181757	Sync.Engine.Clients	INFO	Hiding stale client jQKQnFb1lGMu - in known stale clients list
+1796171181757	Sync.Engine.Clients	INFO	Hiding stale client jQKQnFb1lGMu with age 2593119.2599999905
+1796171181757	Sync.Engine.Clients	INFO	Hiding stale client jTLA7StdCDNi - in known stale clients list
+1796171181757	Sync.Engine.Clients	INFO	Hiding stale client jTLA7StdCDNi with age 2593119.2599999905
+1796171181757	Sync.Engine.Clients	INFO	Hiding stale client l4TFGr3Qa6VH - in known stale clients list
+1796171181757	Sync.Engine.Clients	INFO	Hiding stale client l4TFGr3Qa6VH with age 2593119.2599999905
+1796171181757	Sync.Engine.Clients	INFO	Hiding stale client oBiPgAUenm_V - in known stale clients list
+1796171181757	Sync.Engine.Clients	INFO	Hiding stale client oBiPgAUenm_V with age 2593119.2599999905
+1796171181757	Sync.Engine.Clients	INFO	Hiding stale client p4WbtvaF7Ra4 - in known stale clients list
+1796171181757	Sync.Engine.Clients	INFO	Hiding stale client p4WbtvaF7Ra4 with age 2593119.2599999905
+1796171181757	Sync.Engine.Clients	INFO	Hiding stale client qfZJTYQ94Qv6 - in known stale clients list
+1796171181757	Sync.Engine.Clients	INFO	Hiding stale client qfZJTYQ94Qv6 with age 2593119.2599999905
+1796171181757	Sync.Engine.Clients	INFO	Hiding stale client s2G_WRlplNE9 - in known stale clients list
+1796171181757	Sync.Engine.Clients	INFO	Hiding stale client s2G_WRlplNE9 with age 2593119.2599999905
+1796171181757	Sync.Engine.Clients	INFO	Hiding stale client tYWLG2dncHrJ - in known stale clients list
+1796171181757	Sync.Engine.Clients	INFO	Hiding stale client tYWLG2dncHrJ with age 2593119.2599999905
+1796171181757	Sync.Engine.Clients	INFO	Hiding stale client uTW46An7CxaS - in known stale clients list
+1796171181757	Sync.Engine.Clients	INFO	Hiding stale client uTW46An7CxaS with age 2593119.2599999905
+1796171181757	Sync.Engine.Clients	INFO	Hiding stale client unjJ1mWuiDXC - in known stale clients list
+1796171181757	Sync.Engine.Clients	INFO	Hiding stale client wljtvGBdURPF - in known stale clients list
+1796171181757	Sync.Engine.Clients	INFO	Hiding stale client z6Rafyor_orJ - in known stale clients list
+1796171181757	Sync.Engine.Clients	INFO	Hiding stale client z6Rafyor_orJ with age 2593119.2599999905
+1796171181758	Sync.Engine.Clients	INFO	Uploading 0 outgoing records
+1796171181758	Sync.Synchronizer	INFO	Updating enabled engines: 7 clients.
+1796171181759	Sync.Synchronizer	INFO	Syncing all enabled engines.
+1796171181759	Sync.Engine.Prefs	INFO	Records: 0 applied, 0 successfully, 0 failed to apply, 0 newly failed to apply, 0 reconciled.
+1796171181759	Sync.Engine.Prefs	INFO	Uploading 0 outgoing records
+1796171181759	Sync.Engine.Passwords	INFO	Records: 0 applied, 0 successfully, 0 failed to apply, 0 newly failed to apply, 0 reconciled.
+1796171181760	Sync.Engine.Passwords	DEBUG	UpdatePlan: deleting 0 records...
+1796171181760	Sync.Engine.Passwords	DEBUG	UpdatePlan: Updating 0 existing mirror records...
+1796171181760	Sync.Engine.Passwords	DEBUG	UpdatePlan: Inserting 0 new mirror records...
+1796171181760	Sync.Engine.Passwords	DEBUG	UpdatePlan: Updating 0 reconciled local records...
+1796171181760	Sync.Engine.Tabs	DEBUG	Transaction commited after 25.72µs
+1796171181760	Sync.Engine.Passwords	DEBUG	Updating last sync to 1796084055.88
+1796171181763	Sync.Status	DEBUG	Status for engine passwords: error.engine.reason.unknown_fail
+1796171181763	Sync.Status	DEBUG	Status.service: success.status_ok => error.sync.failed_partial
+1796171181763	Sync.ErrorHandler	DEBUG	passwords failed: UnexpectedLoginsApiError: Error: reason: Error executing SQL: attempt to write a readonly database(moz-src:///toolkit/components/uniffi-bindgen-gecko-js/components/generated/RustLogins.sys.mjs:1684:8) JS Stack trace: LoginsApiError@RustLogins.sys.mjs:1684:8
+UnexpectedLoginsApiError@RustLogins.sys.mjs:1886:9
+read@RustLogins.sys.mjs:1939:24
+lift@UniFFI.sys.mjs:273:17
+handleRustResult@UniFFI.sys.mjs:647:13
+apply@RustLogins.sys.mjs:2364:16
+1796171181764	Sync.Engine.Tabs	INFO	update_local_state has 12 tab entries
+1796171181764	FirefoxAccounts	TRACE	Getting command keys: https://identity.mozilla.com/cmd/open-uri
+1796171181765	FirefoxAccounts	TRACE	Getting command keys: https://identity.mozilla.com/cmd/close-uri/v1
+1796171181766	Sync.Engine.Tabs	INFO	Records: 0 applied, 0 successfully, 0 failed to apply, 0 newly failed to apply, 0 reconciled.
+1796171181766	Sync.Engine.Tabs	DEBUG	Updating last sync to 1796170889.45
+1796171181766	Sync.Engine.Tabs	INFO	prepare_for_upload found 12 tabs
+1796171181767	Sync.Engine.Tabs	INFO	Uploading 1 outgoing records
+1796171181767	Sync.Engine.Tabs	INFO	Posting 1 records of 10539 bytes with batch=true
+1796171181767	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1796171181768	Sync.Collection	DEBUG	POST Length: 10539
+1796171181930	Sync.Collection	DEBUG	POST success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/205016359/storage/tabs?batch=true&commit=true
+1796171181930	Sync.Engine.Tabs	INFO	sync uploaded 1 records
+1796171181930	Sync.Engine.Tabs	DEBUG	Updating last sync to 1796171181.84
+1796171181933	Sync.Engine.Bookmarks	DEBUG	Checking if server sync ID cv-FaP_UpnZI matches existing
+1796171181939	Sync.Engine.Bookmarks	INFO	Records: 0 applied, 0 successfully, 0 failed to apply, 0 newly failed to apply, 0 reconciled.
+1796171181939	Sync.Engine.Bookmarks.Mirror	DEBUG	Merging bookmarks in Rust
+1796171182110	Sync.Engine.Bookmarks.Mirror	DEBUG	Merging bookmarks in Rust took 171.612ms
+1796171182110	Sync.Engine.Bookmarks.Mirror	DEBUG	No changes detected in both mirror and Places
+1796171182110	Sync.Engine.Bookmarks	INFO	Uploading 0 outgoing records
+1796171182111	Sync.Engine.Bookmarks.BookmarkSyncUtils	DEBUG	pushChanges: Processed change records: {"weak":0,"skipped":0,"updated":0}
+1796171182111	Sync.Engine.Addons	DEBUG	Refreshing reconciler state
+1796171182111	Sync.AddonsReconciler	INFO	Refreshing global state from AddonManager.
+1796171182111	Sync.AddonsReconciler	DEBUG	Rectifying state for addon Form Autofill (version=1.0.1, id=formautofill@mozilla.org)
+1796171182111	Sync.AddonsReconciler	DEBUG	Rectifying state for addon IPP Activator (version=0.3, id=ipp-activator@mozilla.com)
+1796171182111	Sync.AddonsReconciler	DEBUG	Rectifying state for addon New Tab (version=160.5.0, id=newtab@mozilla.org)
+1796171182111	Sync.AddonsReconciler	DEBUG	Rectifying state for addon Picture-In-Picture (version=1.0.0, id=pictureinpicture@mozilla.org)
+1796171182111	Sync.AddonsReconciler	DEBUG	Rectifying state for addon Add-ons Search Detection (version=3.0.0, id=addons-search-detection@mozilla.com)
+1796171182111	Sync.AddonsReconciler	DEBUG	Rectifying state for addon Web Compatibility Interventions (version=160.4.0, id=webcompat@mozilla.org)
+1796171182111	Sync.AddonsReconciler	DEBUG	Rectifying state for addon Default (version=1.4.2, id=default-theme@mozilla.org)
+1796171182111	Sync.AddonsReconciler	DEBUG	Rectifying state for addon Light (version=1.3.4, id=firefox-compact-light@mozilla.org)
+1796171182111	Sync.AddonsReconciler	DEBUG	Rectifying state for addon Dark (version=1.3.4, id=firefox-compact-dark@mozilla.org)
+1796171182111	Sync.AddonsReconciler	DEBUG	Rectifying state for addon Firefox Alpenglow (version=1.5.3, id=firefox-alpenglow@mozilla.org)
+1796171182111	Sync.AddonsReconciler	DEBUG	Rectifying state for addon Plasma Integration (version=2.1, id=plasma-browser-integration@kde.org)
+1796171182111	Sync.AddonsReconciler	DEBUG	Rectifying state for addon Smoke (version=1.1, id=nova-smoke@mozilla.org)
+1796171182111	Sync.AddonsReconciler	DEBUG	Rectifying state for addon Search by Image (version=8.5.3, id={2e5ff8c8-32fe-46d0-9fc8-6b8986621f3c})
+1796171182111	Sync.AddonsReconciler	DEBUG	Rectifying state for addon Lavender (version=1.1, id=nova-lavender@mozilla.org)
+1796171182111	Sync.AddonsReconciler	DEBUG	Rectifying state for addon To Google Translate (version=4.3.1, id=jid1-93WyvpgvxzGATw@jetpack)
+1796171182111	Sync.AddonsReconciler	DEBUG	Rectifying state for addon Sweet-Dark (version=4.0, id={59f619c8-220b-4a27-8918-bf1537bc060a})
+1796171182111	Sync.AddonsReconciler	DEBUG	Rectifying state for addon Lagoon (version=1.1, id=nova-lagoon@mozilla.org)
+1796171182111	Sync.AddonsReconciler	DEBUG	Rectifying state for addon Flame (version=1.1, id=nova-flame@mozilla.org)
+1796171182111	Sync.AddonsReconciler	DEBUG	Rectifying state for addon Tokyo Night (version=1.0, id={4520dc08-80f4-4b2e-982a-c17af42e5e4d})
+1796171182111	Sync.AddonsReconciler	DEBUG	Rectifying state for addon OneTab (version=2.25, id=extension@one-tab.com)
+1796171182111	Sync.AddonsReconciler	DEBUG	Rectifying state for addon Proton VPN: Fast & Secure (version=1.3.11, id=vpn@proton.ch)
+1796171182111	Sync.AddonsReconciler	DEBUG	Rectifying state for addon Video Download Helper (version=10.7.9.2, id={b9db16a4-6edc-47ec-a1f4-b86292ed211d})
+1796171182111	Sync.AddonsReconciler	DEBUG	Rectifying state for addon Spark (version=1.1, id=nova-spark@mozilla.org)
+1796171182111	Sync.AddonsReconciler	DEBUG	Rectifying state for addon Dark Reader (version=4.9.135, id=addon@darkreader.org)
+1796171182111	Sync.AddonsReconciler	DEBUG	Rectifying state for addon Tokyo Night by xMdb (version=1.0, id={6c8ef7a0-0691-4323-8bdc-af24f54985ec})
+1796171182111	Sync.AddonsReconciler	DEBUG	Rectifying state for addon Sun (version=1.1, id=nova-sun@mozilla.org)
+1796171182111	Sync.AddonsReconciler	DEBUG	Rectifying state for addon ProtonMail Launcher (version=2.0.1, id={b9e14cae-1155-449c-9ab1-dcb3728bcc9e})
+1796171182111	Sync.AddonsReconciler	DEBUG	Rectifying state for addon uBlock Origin (version=1.77.4, id=uBlock0@raymondhill.net)
+1796171182111	Sync.AddonsReconciler	DEBUG	Rectifying state for addon Dusk (version=1.1, id=nova-dusk@mozilla.org)
+1796171182111	Sync.AddonsReconciler	DEBUG	Rectifying state for addon Tide (version=1.1, id=nova-tide@mozilla.org)
+1796171182111	Sync.AddonsReconciler	DEBUG	Rectifying state for addon Ash (version=1.1, id=nova-ash@mozilla.org)
+1796171182111	Sync.AddonsReconciler	DEBUG	Rectifying state for addon Allow Right-Click (version=0.6.9, id={278b0ae0-da9d-4cc6-be81-5aa7f3202672})
+1796171182111	Sync.AddonsReconciler	DEBUG	Rectifying state for addon Flare (version=1.1, id=nova-flare@mozilla.org)
+1796171182111	Sync.AddonsReconciler	DEBUG	Rectifying state for addon Chrome Mask (version=11.0.0, id=chrome-mask@overengineer.dev)
+1796171182111	Sync.AddonsReconciler	DEBUG	Rectifying state for addon Flagfox (version=7.0.3, id={1018e4d6-728f-4b20-ad56-37578a4de76b})
+1796171182111	Sync.AddonsReconciler	DEBUG	Rectifying state for addon Proton Pass: Free Password Manager (version=1.45.0, id=78272b6fa58f4a1abaac99321d503a20@proton.me)
+1796171182111	Sync.AddonsReconciler	DEBUG	Rectifying state for addon OpenH264 Video Codec provided by Cisco Systems, Inc. (version=2.6.0, id=gmp-gmpopenh264)
+1796171182111	Sync.AddonsReconciler	DEBUG	Rectifying state for addon Widevine Content Decryption Module provided by Google Inc. (version=4.10.3112.0, id=gmp-widevinecdm)
+1796171182112	Sync.AddonsReconciler	INFO	Saving reconciler state to file: addonsreconciler
+1796171182112	Sync.Engine.Addons	INFO	Records: 0 applied, 0 successfully, 0 failed to apply, 0 newly failed to apply, 0 reconciled.
+1796171182112	Sync.Engine.Addons	INFO	Uploading 0 outgoing records
+1796171182112	Sync.Engine.Addresses	INFO	Records: 0 applied, 0 successfully, 0 failed to apply, 0 newly failed to apply, 0 reconciled.
+1796171182112	Sync.Engine.Addresses	INFO	Uploading 0 outgoing records
+1796171182112	Sync.Engine.CreditCards	INFO	Records: 0 applied, 0 successfully, 0 failed to apply, 0 newly failed to apply, 0 reconciled.
+1796171182112	Sync.Engine.CreditCards	INFO	Uploading 0 outgoing records
+1796171182112	Sync.Engine.Forms	INFO	Records: 0 applied, 0 successfully, 0 failed to apply, 0 newly failed to apply, 0 reconciled.
+1796171182112	Sync.Engine.Forms	INFO	Uploading 0 outgoing records
+1796171182112	Sync.Engine.History	DEBUG	Checking if server sync ID 1uwPXds3Pxj7 matches existing
+1796171182113	Sync.Engine.History	INFO	Records: 0 applied, 0 successfully, 0 failed to apply, 0 newly failed to apply, 0 reconciled.
+1796171182113	Sync.Engine.History	INFO	Uploading 0 outgoing records
+1796171182113	Sync.Engine.Extension-Storage	DEBUG	Initializing sync temp tables
+1796171182113	Sync.Engine.Extension-Storage	INFO	Records: 0 applied, 0 successfully, 0 failed to apply, 0 newly failed to apply, 0 reconciled.
+1796171182113	Sync.Engine.Extension-Storage	DEBUG	get_outgoing found 0 items
+1796171182113	Sync.Engine.Extension-Storage	INFO	Uploading 0 outgoing records
+1796171182113	Sync.Engine.Extension-Storage	DEBUG	Initializing sync temp tables
+1796171182113	Sync.Doctor	INFO	Skipping check of prefs - disabled via preferences
+1796171182113	Sync.Doctor	INFO	Skipping check of passwords - disabled via preferences
+1796171182113	Sync.Doctor	INFO	Skipping check of tabs - disabled via preferences
+1796171182113	Sync.Doctor	INFO	Skipping check of bookmarks - disabled via preferences
+1796171182113	Sync.Doctor	INFO	Skipping check of addons - disabled via preferences
+1796171182113	Sync.Doctor	INFO	Skipping check of addresses - disabled via preferences
+1796171182113	Sync.Doctor	INFO	Skipping check of creditcards - disabled via preferences
+1796171182113	Sync.Doctor	INFO	Skipping check of forms - disabled via preferences
+1796171182113	Sync.Doctor	INFO	Skipping check of history - disabled via preferences
+1796171182113	Sync.Doctor	INFO	Skipping check of extension-storage - disabled via preferences
+1796171182113	Sync.Doctor	INFO	Skipping validation: no engines qualify
+1796171182114	Sync.Synchronizer	INFO	Sync completed at 2026-12-01 18:26:22 after 0.88 secs.
+1796171182114	Sync.Declined	DEBUG	Handling remote declined: []
+1796171182114	Sync.Declined	DEBUG	Handling local declined: []
+1796171182114	Sync.Declined	DEBUG	Declined changed? false
+1796171182114	Sync.Service	INFO	No change to declined engines. Not reuploading meta/global.
+1796171182114	Sync.ErrorHandler	ERROR	Some engines did not sync correctly.
+1796171182114	Sync.SyncScheduler	DEBUG	Next sync in 600000 ms. (why=schedule)

@@ -1,0 +1,27 @@
+1795806334766	Sync.SyncScheduler	DEBUG	Next sync in 3600000 ms. (why=schedule)
+1795807361662	Sync.SyncScheduler	DEBUG	Network link status changed to "down". Offline?: false
+1795807361663	Sync.SyncScheduler	DEBUG	Clearing sync triggers and the global score.
+1795807361663	Sync.SyncScheduler	DEBUG	Next sync in 3600000 ms. (why=schedule)
+1795807361665	Sync.SyncScheduler	DEBUG	Network link status changed to "changed". Offline?: false
+1795807361673	Sync.SyncScheduler	DEBUG	Woke from sleep.
+1795807361674	Sync.SyncScheduler	DEBUG	Online, will sync in 2s.
+1795807361674	Sync.SyncScheduler	DEBUG	Next sync in 2000 ms. (why=wake_notification)
+1795807361674	Sync.SyncScheduler	DEBUG	Network link status changed to "changed". Offline?: false
+1795807363674	Sync.Service	DEBUG	User-Agent: Firefox/160.0.1 (Linux x86_64) FxSync/1.162.0.20261116130455.desktop
+1795807363674	Sync.Service	INFO	Starting sync at 2026-11-27 13:22:43 in browser session x-ZbNq4TswqQ
+1795807363674	Sync.SyncScheduler	DEBUG	Clearing sync triggers and the global score.
+1795807363675	Sync.Status	INFO	Resetting Status.
+1795807363675	Sync.Status	DEBUG	Status.service: success.status_ok => success.status_ok
+1795807363675	FirefoxAccounts	DEBUG	FxAccountsProfileClient: Requested profile
+1795807363675	FirefoxAccounts	DEBUG	getOAuthToken enter for scope 'profile'
+1795807363675	FirefoxAccounts	TRACE	getCachedToken returning cached token
+1795807363675	FirefoxAccounts	DEBUG	getOAuthToken returning a cached token with scope 'profile'
+1795807363675	Services.Common.RESTRequest	DEBUG	GET request to https://profile.accounts.firefox.com/v1/profile
+1795807363676	Services.Common.RESTRequest	DEBUG	GET https://profile.accounts.firefox.com/v1/profile failed: 2152398878 - NS_ERROR_UNKNOWN_HOST
+1795807363676	FirefoxAccounts	ERROR	Background refresh of profile failed: {"name":"FxAccountsProfileClientError","code":null,"errno":998,"error":"NETWORK_ERROR","message":"[Exception... \"NS_ERROR_UNKNOWN_HOST\"  nsresult: \"0x804b001e (NS_ERROR_UNKNOWN_HOST)\"  location: \"JS frame :: resource://services-common/rest.sys.mjs :: onStopRequest :: line 478\"  data: no]"}
+1795807363676	Sync.Resource	WARN	GET request to https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/205016359/info/collections failed: [Exception... "The lookup of the hostname failed"  nsresult: "0x804b001e (NS_ERROR_UNKNOWN_HOST)"  location: "<unknown>"  data: no] No traceback available
+1795807363676	Sync.Status	DEBUG	Status.sync: success.sync => error.login.reason.network
+1795807363676	Sync.Status	DEBUG	Status.service: success.status_ok => error.sync.failed
+1795807363676	Sync.ErrorHandler	ERROR	Sync encountered an error: [Exception... "The lookup of the hostname failed"  nsresult: "0x804b001e (NS_ERROR_UNKNOWN_HOST)"  location: "<unknown>"  data: no] No traceback available
+1795807363676	Sync.SyncScheduler	DEBUG	Next sync in 3600000 ms. (why=reschedule)
+1795807363677	Sync.Service	DEBUG	Exception calling anonymous function: [Exception... "The lookup of the hostname failed"  nsresult: "0x804b001e (NS_ERROR_UNKNOWN_HOST)"  location: "<unknown>"  data: no] No traceback available

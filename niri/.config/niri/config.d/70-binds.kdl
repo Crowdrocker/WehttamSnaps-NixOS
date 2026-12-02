@@ -92,7 +92,7 @@ binds {
     // ── WehttamSnaps specific ──
     Mod+Shift+G    hotkey-overlay-title="Gamemode"               { spawn "gamemode"; }
     Mod+Shift+S                                                  { spawn "sh" "-c" "/usr/bin/sound-system steam-launch && steam"; }
-    Mod+Alt+G                                                    { spawn "/usr/bin/game-launcher"; }
+    Mod+Alt+G repeat=false hotkey-overlay-title="Game Launcher" { spawn "/run/current-system/sw/bin/qs" "-c" "ws-games"; }
 
     // ── Screenshots (SNAPS-OS wayshell scripts) ──
     Mod+Ctrl+F10   hotkey-overlay-title="Screenshot window"      { spawn "sh" "-c" "~/.config/snapsos/wayshell/configs/ss-capture.sh active"; }
