@@ -51,20 +51,19 @@
 "Mod+Return" = { action = "spawn sh -c '/usr/bin/sound-system open-terminal && ghostty'", repeat = false }
 "Mod+Shift+Return" = { action = "spawn kitty", repeat = false }
 "Mod+Alt+B" = { action = "spawn sh -c '/usr/bin/sound-system launch-firefox && firefox'", repeat = false }
-"Mod+E" = { action = "spawn sh -c '/usr/bin/sound-system open-files && dolphin'", repeat = false }
+"Mod+E" = { action = "spawn sh -c '/usr/bin/sound-system open-files && luciole'", repeat = false }
 "Mod+Shift+T" = { action = "spawn sh -c '/usr/bin/sound-system launch-kate && kate'", repeat = false }
 "Mod+Ctrl+O" = { action = "spawn sh -c '/usr/bin/sound-system launch-obs && obs'", repeat = false }
 "Mod+Alt+S" = { action = "spawn sh -c '/usr/bin/sound-system steam-launch && steam'", repeat = false }
 
 # Terminal & Yazi (Nano-first)
 "Mod+Alt+Return" = { action = "spawn sh -c \"/usr/bin/sound-system open-terminal && ghostty\"", repeat = false }
-"Super+Alt+E" = { action = "spawn ghostty -e yazi", repeat = false }
 
 # WehttamSnaps Modes & Menus
 "Mod+Ctrl+W" = { action = "spawn sound-system workmode", repeat = false }
 "Mod+Shift+G" = { action = "spawn sound-system gamemode", repeat = false }
 "Mod+Alt+J" = { action = "spawn /usr/bin/jarvis-menu", repeat = false }
-
+"Mod+Alt+G" = { action = "spawn qs -c ws-games", repeat = false }
 "Mod+Z" = { action = "spawn sh -c '$HOME/jarvis-voice/.venv/bin/python $HOME/jarvis-voice/main.py --once'", repeat = false }
 
 

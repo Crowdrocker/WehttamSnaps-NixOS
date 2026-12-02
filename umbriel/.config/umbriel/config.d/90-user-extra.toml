@@ -250,8 +250,6 @@ default_maximize = true
 # Fix broken TOML quote escaping on SNAPS-OS tips
 "Mod+0" = "spawn sh -c 'notify-send \"SNAPS-OS Tips\" \"$(shuf -n 1 ~/.config/snapsos/tips/tips.list | sed \"s/.*: //\")\"'"
 
-# Fix Yazi launch command inside Ghostty
-"Mod+E" = { action = "spawn ghostty -e yazi", repeat = false }
 
 # Override direct game-launcher spawn with your Umbriel scratchpad toggle
 "Mod+Ctrl+G" = { action = "scratchpad-toggle games", repeat = false }

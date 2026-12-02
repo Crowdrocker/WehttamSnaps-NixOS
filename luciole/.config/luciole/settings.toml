@@ -16,6 +16,7 @@ remember_folder_views = true
 show_hidden = true
 show_preview = false
 show_sidebar = true
+sidebar_width = 210
 size_column_width = 118
 sort_by = "type"
 type_column_width = 152

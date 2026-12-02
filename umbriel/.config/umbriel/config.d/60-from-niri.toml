@@ -34,7 +34,7 @@
 "Mod+Ctrl+D" = "spawn sh -c '~/.config/niri/scripts/webapp-launcher.sh discord'"
 "Mod+Shift+G" = "spawn gamemode"
 "Mod+Shift+S" = "spawn sh -c '/usr/bin/sound-system steam-launch && steam'"
-"Mod+Alt+G" = "spawn /usr/bin/game-launcher"
+#"Mod+Alt+G" = "spawn /usr/bin/game-launcher"
 "Mod+Ctrl+F10" = "spawn sh -c '~/.config/snapsos/wayshell/configs/ss-capture.sh active'"
 "Mod+Shift+F10" = "spawn sh -c '~/.config/snapsos/wayshell/configs/ss-capture.sh output'"
 "Mod+Ctrl+Shift+F10" = "spawn sh -c '~/.config/snapsos/wayshell/configs/ss-capture.sh screen'"
