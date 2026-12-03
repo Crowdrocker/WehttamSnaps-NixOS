@@ -41,25 +41,35 @@ ShellRoot {
         onTriggered: Qt.quit()
     }
 
+    function launchDetached(args) {
+        Quickshell.execDetached(["setsid", "-f", ...args])
+    }
+
     function launchSelected() {
         if (filteredGames.length === 0 || currentIndex < 0 || currentIndex >= filteredGames.length)
             return
 
             var game = filteredGames[currentIndex]
-            var coverArg = game.cover ? (" -i '" + game.cover.replace(/'/g, "'\\''") + "'") : ""
-            var safeName = game.name.replace(/'/g, "'\\''")
 
-            var cmd =
-            "setsid -f sh -c \"sound-system steam-launch >/dev/null 2>&1\" && " +
-            "setsid -f sh -c \"notify-send -t 3000 'iDROID' 'Launching: " + safeName + "'" + coverArg + " >/dev/null 2>&1\" && " +
-            "setsid -f sh -c \"" + game.run_command.replace(/"/g, '\\"') + " >/dev/null 2>&1\""
+            // Focus workspace "3" (DP-1) before launching
+            launchDetached(["niri", "msg", "action", "focus-workspace", "3"])
 
-            launchProc.command = ["sh", "-c", cmd]
-            launchProc.running = true
+            // Play launch sound & show iDROID notification detached from QuickShell
+            launchDetached(["sh", "-c", "sound-system steam-launch >/dev/null 2>&1"])
+
+            var notifyArgs = ["notify-send", "-t", "3000", "iDROID", "Launching: " + game.name]
+            if (game.cover) {
+                notifyArgs.push("-i", game.cover)
+            }
+            launchDetached(notifyArgs)
+
+            // Launch game in its own session completely detached from QuickShell
+            launchDetached(["sh", "-c", game.run_command + " >/dev/null 2>&1"])
+
             quitTimer.restart()
     }
 
-    // Load catalog directly from your existing game-launcher --json
+    // Load catalog directly from game-launcher --json
     Process {
         id: catalogProc
         command: ["game-launcher", "--json"]
@@ -74,10 +84,6 @@ ShellRoot {
                 }
             }
         }
-    }
-
-    Process {
-        id: launchProc
     }
 
     PanelWindow {
@@ -264,72 +270,79 @@ ShellRoot {
                                         horizontalAlignment: Text.AlignHCenter
                                     }
 
-                                    // Backend Badge (STEAM / LUTRIS)
-Rectangle {
-anchors.top: parent.top
-anchors.right: parent.right
-anchors.margins: 6
-width: badgeText.implicitWidth + 12
-height: 20
-radius: 5
-color: "#dd080012"
-border.width: 1
-border.color: root.colPink
-Text {
-id: badgeText
-anchors.centerIn: parent
-text: modelData.backend.toUpperCase()
-color: root.colPink
-font.family: "JetBrainsMono Nerd Font"
-font.pixelSize: 9
-font.bold: true
-}
-}
-}
-// Game Title
-Text {
-Layout.fillWidth: true
-text: modelData.name
-color: isSelected ? root.colCyan : root.colText
-font.family: "JetBrainsMono Nerd Font"
-font.pixelSize: 12
-font.bold: isSelected
-elide: Text.ElideRight
-horizontalAlignment: Text.AlignHCenter
-}
-}
-MouseArea {
-anchors.fill: parent
-hoverEnabled: true
-onEntered: root.currentIndex = index
-onClicked: {
-root.currentIndex = index
-root.launchSelected()
-}
-}
-}
-}
-}
-// ── Bottom Status & Controls Bar ──
-RowLayout {
-Layout.fillWidth: true
-Text {
-text: root.filteredGames.length > 0
-? ("SELECTED: " + root.filteredGames[root.currentIndex].name + "  [AppID: " + root.filteredGames[root.currentIndex].id + "]")
-: "NO MATCHING GAMES"
-color: root.colText
-font.family: "JetBrainsMono Nerd Font"
-font.pixelSize: 12
-}
-Item { Layout.fillWidth: true }
-Text {
-text: "←/→ NAVIGATE   ·   TYPE TO FILTER   ·   ENTER LAUNCH   ·   ESC CLOSE"
-color: root.colMuted
-font.family: "JetBrainsMono Nerd Font"
-font.pixelSize: 11
-}
-}
-}
-}
-}
+                                    // Backend Badge (STEAM / LUTRIS / FAUGUS)
+                                    Rectangle {
+                                        anchors.top: parent.top
+                                        anchors.right: parent.right
+                                        anchors.margins: 6
+                                        width: badgeText.implicitWidth + 12
+                                        height: 20
+                                        radius: 5
+                                        color: "#dd080012"
+                                        border.width: 1
+                                        border.color: root.colPink
+
+                                        Text {
+                                            id: badgeText
+                                            anchors.centerIn: parent
+                                            text: modelData.backend.toUpperCase()
+                                            color: root.colPink
+                                            font.family: "JetBrainsMono Nerd Font"
+                                            font.pixelSize: 9
+                                            font.bold: true
+                                        }
+                                    }
+                                }
+
+                                // Game Title
+                                Text {
+                                    Layout.fillWidth: true
+                                    text: modelData.name
+                                    color: isSelected ? root.colCyan : root.colText
+                                    font.family: "JetBrainsMono Nerd Font"
+                                    font.pixelSize: 12
+                                    font.bold: isSelected
+                                    elide: Text.ElideRight
+                                    horizontalAlignment: Text.AlignHCenter
+                                }
+                            }
+
+                            MouseArea {
+                                anchors.fill: parent
+                                hoverEnabled: true
+                                onEntered: root.currentIndex = index
+                                onClicked: {
+                                    root.currentIndex = index
+                                    root.launchSelected()
+                                }
+                            }
+                        }
+                    }
+                }
+
+                // ── Bottom Status & Controls Bar ──
+                RowLayout {
+                    Layout.fillWidth: true
+
+                    Text {
+                        text: root.filteredGames.length > 0
+                        ? ("SELECTED: " + root.filteredGames[root.currentIndex].name + "  [ID: " + root.filteredGames[root.currentIndex].id + "]")
+                        : "NO MATCHING GAMES"
+                        color: root.colText
+                        font.family: "JetBrainsMono Nerd Font"
+                        font.pixelSize: 12
+                    }
+
+                    Item { Layout.fillWidth: true }
+
+                    Text {
+                        text: "←/→ NAVIGATE   ·   TYPE TO FILTER   ·   ENTER LAUNCH   ·   ESC CLOSE"
+                        color: root.colMuted
+                        font.family: "JetBrainsMono Nerd Font"
+                        font.pixelSize: 11
+                    }
+                }
+            }
+        }
+    }
 }

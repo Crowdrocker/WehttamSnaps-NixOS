@@ -16,15 +16,6 @@ window-rule {
     clip-to-geometry true
 }
 
-// Gaming surfaces: avoid client clipping so fullscreen games remain eligible
-// for direct scanout. Keep the global rounded/clipped behavior for normal apps.
-window-rule {
-    match app-id=r#"^(gamescope|steam_app_[0-9]+|dota2|lutris|net\.lutris\..*|heroic|com\.heroicgameslauncher\.hgl|org\.prismlauncher\.PrismLauncher|minecraft|wine|wine64)$"#
-
-    geometry-corner-radius 0
-    clip-to-geometry false
-}
-
 // Dim unfocused windows slightly for visual hierarchy.
 window-rule {
     match is-active=false
@@ -63,52 +54,40 @@ window-rule {
     shadow { off; }
 }
 
-// ── Privacy: block password managers from screen capture ────────────────────
-// Uncomment the block below to hide these apps during screencasts.
-// /-window-rule {
-//     match app-id=r#"^org\.keepassxc\.KeePassXC$"#
-//     match app-id=r#"^org\.gnome\.World\.Secrets$"#
-//     block-out-from "screen-capture"
-// }
-
-// ── Floating apps ───────────────────────────────────────────────────────────
-// Apps that work better as floating windows.
-// window-rule {
-//     match app-id="pavucontrol"
-//     open-floating true
-// }
-// window-rule {
-//     match app-id="nm-connection-editor"
-//     open-floating true
-// }
-// window-rule {
-//     match app-id=r#"^org\.gnome\.Calculator$"#
-//     open-floating true
-// }
 // ╭────────────────────────────── GAMING RULES ──────────────────────────────╮
 
-// 1. Force Games and Micro-Compositors to open in Exclusive Fullscreen
+// 1. Game Surfaces: Workspace 3 (DP-1), Fullscreen, No Clipping, Full Opacity
 window-rule {
-    // Match games running natively or sandboxed inside Gamescope
-    match app-id="^gamescope$"
-    match title="^The Division 2$"
+    match app-id=r#"^(gamescope|steam_app_\d+|dota2|minecraft|wine|wine64)$"#
+    match title=r#"^(Tom Clancy's The Division( 2)?|Cyberpunk 2077|Fallout 4|FarCry 5|Ghost Recon Breakpoint|Marvel's Avengers|Need for Speed Payback|(Rise|Shadow) of the Tomb Raider|The First Descendant|Warframe|Watch Dogs( 2|: Legion)?|Call of Duty)$"#
 
-    // Force full-screen geometry and bypass Niri's tiling bounds
+    open-on-workspace "3"
     open-fullscreen true
-    default-column-width { proportion 1.0; }
+    geometry-corner-radius 0
+    clip-to-geometry false
+    opacity 1.0
+    draw-border-with-background false
 
+    focus-ring {
+        off
+    }
+    border {
+        off
+    }
 }
 
-// 2. Prevent Screentime Out or Blanking during Controller/Keyboard Gaming
+// 2. Game Launchers: Keep on Workspace 3 Maximized Without Breaking Popups
 window-rule {
-    match app-id="^gamescope$"
-    match app-id="^steam_app_"
+    match app-id=r#"^(net\.lutris\.Lutris|lutris|heroic|com\.heroicgameslauncher\.hgl|org\.prismlauncher\.PrismLauncher|bottles)$"#
 
+    open-on-workspace "3"
+    open-maximized true
+    geometry-corner-radius 0
+    clip-to-geometry false
 }
 
-// 3. Keep Game Launchers Clean & Break Settings into Floating Mode
+// 3. Main Steam & Third-Party Launcher Dashboards (Tiled)
 window-rule {
-    // Only tile the main Steam client dashboard container
     match app-id="^steam$" title="^Steam$"
     match title="^Ubisoft Connect$"
     match title="^Wine tool$"
@@ -116,16 +95,14 @@ window-rule {
     default-column-width { proportion 0.8; }
 }
 
+// 4. Steam & Game Dialogs/Popups (Floating Over Current Workspace)
 window-rule {
-    // Force settings, friends, and chats to open floating over your workspaces
-    match app-id="^steam$" title="^Steam Settings$|^Friends List$|^Chat$|^Music Player$|^Screenshot Manager$"
-    match app-id="^steam$" title="^Servers$|^Screenshots$|^News$|^Game Servers$|^Remote Play$"
-    match app-id="^steam_app_.*$" title="^Settings$"
+    match app-id="^steam$" title=r#"^(Steam Settings|Friends List|Chat|Music Player|Screenshot Manager|Special Offers|Servers|Screenshots|News|Game Servers|Remote Play)$"#
+    match app-id=r#"^steam_app_\d+$"# title="^Settings$"
 
     open-floating true
     geometry-corner-radius 12
 
-    // Cyberpunk border override matching your layout aesthetic
     border {
         width 3
         active-gradient from="#00f3ff" to="#ff00a0" angle=45 relative-to="workspace-view"
