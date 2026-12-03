@@ -21,7 +21,7 @@
   };
   services.udisks2.enable = true;
 
-  programs.fish.enable = true;
+  programs.bash.enable = true;
   users.users.${userName} = {
     isNormalUser = true;
     extraGroups = [ "wheel" "networkmanager" "video" "render" "audio" ];
