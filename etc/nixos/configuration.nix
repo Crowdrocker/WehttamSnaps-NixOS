@@ -14,6 +14,7 @@
     ./modules/gaming.nix
     ./modules/inir.nix
     ./modules/sound-system.nix
+    ./modules/snaps-game-deck.nix
   ];
 
   # Latest Kernel & Early AMD GPU Load
