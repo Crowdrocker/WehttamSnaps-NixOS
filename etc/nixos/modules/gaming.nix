@@ -13,6 +13,7 @@
 
   # Force Vulkan, DXVK, OpenCL, and ROCm apps (including Steam) onto the RX 7600
   environment.variables = {
+    DRI_PRIME = "1002:7480!";
     HSA_OVERRIDE_GFX_VERSION = "11.0.0";
     MESA_VK_DEVICE_SELECT = "1002:7480!";
     DXVK_FILTER_DEVICE_NAME = "RX 7600";
